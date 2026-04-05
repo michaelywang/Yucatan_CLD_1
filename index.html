@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yucatán · August 10–18, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ocean:        #1A6B78;
+    --ocean-light:  #2A8A9A;
+    --aqua:         #3BB8C4;
+    --aqua-light:   #68D0D8;
+    --coral:        #C8593A;
+    --coral-light:  #E07055;
+    --gold:         #C49A3C;
+    --gold-light:   #E0B84A;
+    --sand:         #FAF6EF;
+    --sand-dark:    #EFE6D6;
+    --ink:          #0F1E24;
+    --muted:        #4A6B72;
+    --card-bg:      #FFFFFF;
+    --card-border:  rgba(26,107,120,0.15);
+    --shadow:       rgba(10,40,50,0.10);
+    --nav-bg:       rgba(250,246,239,0.96);
+    --section-alt:  #EEF7F8;
+    --depth1:       rgba(26,107,120,0.06);
+    --depth2:       rgba(59,184,196,0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ocean:        #3BB8C4;
+      --ocean-light:  #5CCAD4;
+      --aqua:         #5CD8E2;
+      --aqua-light:   #80E4EC;
+      --coral:        #E07055;
+      --coral-light:  #F08868;
+      --gold:         #D4A84A;
+      --gold-light:   #ECC96C;
+      --sand:         #0E1C22;
+      --sand-dark:    #162530;
+      --ink:          #E8F4F6;
+      --muted:        #7AACB5;
+      --card-bg:      #132028;
+      --card-border:  rgba(59,184,196,0.18);
+      --shadow:       rgba(0,0,0,0.40);
+      --nav-bg:       rgba(14,28,34,0.97);
+      --section-alt:  #111E25;
+      --depth1:       rgba(26,107,120,0.15);
+      --depth2:       rgba(59,184,196,0.12);
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Outfit', sans-serif; background: var(--sand); color: var(--ink); line-height: 1.65; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: var(--nav-bg); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--card-border);
+    display: flex; align-items: center; padding: 0 24px; height: 54px; overflow-x: auto;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  .nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--ocean); white-space: nowrap; margin-right: 20px; letter-spacing: 0.02em; }
+  nav a { font-size: 0.76rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 0 13px; white-space: nowrap; transition: color 0.2s; height: 54px; display: flex; align-items: center; border-bottom: 2px solid transparent; }
+  nav a:hover { color: var(--ocean); border-bottom-color: var(--ocean); }
+
+  /* ── HERO ── */
+  .hero {
+    margin-top: 54px; min-height: 90vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    position: relative; overflow: hidden; text-align: center; padding: 80px 24px;
+    background: var(--sand-dark);
+  }
+  .hero-waves {
+    position: absolute; inset: 0; opacity: 0.07;
+    background-image:
+      repeating-linear-gradient(0deg, var(--ocean) 0, var(--ocean) 1px, transparent 0, transparent 40px),
+      repeating-linear-gradient(90deg, var(--aqua) 0, var(--aqua) 1px, transparent 0, transparent 60px);
+    background-size: 60px 40px;
+  }
+  .hero-glow {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 70% 55% at 50% 45%, rgba(59,184,196,0.08) 0%, transparent 70%);
+  }
+  .hero-deco {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 65% 50% at 50% 40%, transparent 25%, var(--sand-dark) 85%);
+  }
+  .hero-badge {
+    display: inline-block; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--ocean); border: 1.5px solid var(--ocean);
+    border-radius: 40px; padding: 5px 18px; margin-bottom: 24px; position: relative;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.2rem, 9vw, 7rem);
+    font-weight: 300; line-height: 0.92; letter-spacing: -0.02em; color: var(--ink);
+    position: relative; animation: fadeUp 0.7s 0.1s ease both; margin-bottom: 12px;
+  }
+  .hero h1 em { font-style: italic; color: var(--ocean); }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 300;
+    color: var(--muted); letter-spacing: 0.05em;
+    position: relative; animation: fadeUp 0.7s 0.2s ease both; margin-bottom: 32px;
+  }
+  .hero-meta {
+    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+    position: relative; animation: fadeUp 0.7s 0.3s ease both;
+  }
+  .hero-chip {
+    display: flex; align-items: center; gap: 8px; background: var(--card-bg);
+    border: 1px solid var(--card-border); border-radius: 8px; padding: 10px 16px;
+    font-size: 0.8rem; font-weight: 500; box-shadow: 0 2px 12px var(--shadow);
+  }
+  .hero-scroll { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); animation: bounce 2s 1s infinite; font-size: 1.3rem; opacity: 0.35; }
+
+  /* ── CONNECTOR BANNER ── */
+  .connector {
+    background: linear-gradient(135deg, #0E3D48 0%, var(--ocean) 60%, var(--aqua) 100%);
+    color: white; padding: 28px 32px; display: flex; align-items: center; gap: 24px;
+    flex-wrap: wrap;
+  }
+  .connector-arrow { font-size: 1.8rem; opacity: 0.7; flex-shrink: 0; }
+  .connector-text { flex: 1; min-width: 240px; }
+  .connector-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.65; margin-bottom: 4px; }
+  .connector-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 400; line-height: 1.2; }
+  .connector-detail { font-size: 0.82rem; opacity: 0.8; margin-top: 4px; }
+  .connector-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .connector-chip { background: rgba(255,255,255,0.12); border-radius: 6px; padding: 6px 14px; font-size: 0.78rem; backdrop-filter: blur(4px); white-space: nowrap; }
+
+  /* ── SECTIONS ── */
+  section { padding: 76px 0; }
+  section:nth-child(even) { background: var(--section-alt); }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .section-header { display: flex; align-items: baseline; gap: 20px; margin-bottom: 44px; border-bottom: 1px solid var(--card-border); padding-bottom: 18px; flex-wrap: wrap; }
+  .section-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ocean); white-space: nowrap; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 400; color: var(--ink); line-height: 1.1; }
+  .section-note { margin-left: auto; font-size: 0.78rem; color: var(--muted); }
+
+  /* ── TIP / INFO BOXES ── */
+  .tip-box { margin-top: 14px; background: var(--depth1); border-left: 3px solid var(--ocean); border-radius: 0 8px 8px 0; padding: 12px 16px; font-size: 0.83rem; color: var(--ink); line-height: 1.6; }
+  .tip-box.gold { background: rgba(196,154,60,0.08); border-left-color: var(--gold); }
+  .tip-box.coral { background: rgba(200,89,58,0.07); border-left-color: var(--coral); }
+  .tip-box.aqua { background: var(--depth2); border-left-color: var(--aqua); }
+
+  /* ── BOOKING CHECKLIST ── */
+  .booking-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 20px; }
+  .booking-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
+  .booking-header { padding: 16px 20px 14px; border-bottom: 1px solid var(--card-border); display: flex; align-items: center; gap: 12px; }
+  .booking-urgency { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+  .urg-now { background: rgba(200,89,58,0.15); color: var(--coral); }
+  .urg-soon { background: rgba(196,154,60,0.15); color: var(--gold); }
+  .urg-later { background: rgba(26,107,120,0.12); color: var(--ocean); }
+  .booking-title { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--ink); }
+  .booking-items { padding: 14px 20px; display: flex; flex-direction: column; gap: 10px; }
+  .booking-item { display: flex; gap: 10px; align-items: flex-start; font-size: 0.83rem; }
+  .booking-item .bi-name { font-weight: 600; color: var(--ink); min-width: 160px; flex-shrink: 0; }
+  .booking-item .bi-detail { color: var(--muted); font-size: 0.8rem; }
+  .booking-item .bi-icon { font-size: 1rem; flex-shrink: 0; }
+
+  /* ── TIMELINE ── */
+  .timeline { display: flex; flex-direction: column; }
+  .day-card { display: grid; grid-template-columns: 120px 1fr; border-bottom: 1px solid var(--card-border); padding: 30px 0; opacity: 0; transform: translateY(16px); transition: opacity 0.5s, transform 0.5s; }
+  .day-card.visible { opacity: 1; transform: none; }
+  .day-card:last-child { border-bottom: none; }
+  .day-date { padding-right: 28px; padding-top: 4px; border-right: 2px solid var(--card-border); position: relative; }
+  .day-date::after { content: ''; position: absolute; right: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--ocean); border: 2px solid var(--sand); }
+  .day-num { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 300; color: var(--ocean); line-height: 1; }
+  .day-month { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .day-weekday { font-size: 0.68rem; color: var(--muted); margin-top: 2px; }
+  .day-location { font-size: 0.7rem; font-weight: 600; color: var(--aqua); margin-top: 6px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .day-body { padding-left: 28px; }
+  .day-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
+  .day-tag { display: inline-block; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 10px; border-radius: 20px; margin-bottom: 10px; margin-right: 6px; }
+  .tag-travel { background: rgba(200,89,58,0.12); color: var(--coral); }
+  .tag-whale { background: rgba(26,107,120,0.12); color: var(--ocean); }
+  .tag-dive { background: var(--depth2); color: var(--aqua); }
+  .tag-explore { background: rgba(196,154,60,0.12); color: var(--gold); }
+  .tag-transit { background: rgba(74,107,114,0.10); color: var(--muted); }
+  .day-items { list-style: none; display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+  .day-items li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.87rem; color: var(--ink); }
+  .day-items li .dot { color: var(--ocean); margin-top: 5px; flex-shrink: 0; font-size: 0.5rem; }
+  .day-block { margin-top: 16px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px 20px; }
+  .day-block-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ocean); margin-bottom: 10px; }
+  .day-options { margin-top: 14px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px; padding: 14px 18px; }
+  .day-options-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+  .option-item { display: flex; gap: 10px; align-items: flex-start; font-size: 0.84rem; margin-bottom: 9px; }
+  .option-item:last-child { margin-bottom: 0; }
+  .opt-label { display: inline-block; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.06em; background: var(--ocean); color: white; border-radius: 4px; padding: 2px 7px; margin-top: 2px; flex-shrink: 0; }
+  .opt-label.coral { background: var(--coral); }
+  .opt-label.gold { background: var(--gold); }
+
+  /* ── EXPERIENCE CARDS (deep dive sections) ── */
+  .exp-section { margin-top: 32px; }
+  .exp-section-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-weight: 600;
+    color: var(--ink); margin-bottom: 18px; padding-bottom: 12px;
+    border-bottom: 1px solid var(--card-border); display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  }
+  .exp-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+  .el-ocean { background: rgba(26,107,120,0.12); color: var(--ocean); }
+  .el-aqua { background: rgba(59,184,196,0.14); color: var(--aqua); }
+  .el-coral { background: rgba(200,89,58,0.12); color: var(--coral); }
+  .el-gold { background: rgba(196,154,60,0.14); color: var(--gold); }
+
+  .site-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; margin-bottom: 16px; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+  .site-card:hover { transform: translateY(-2px); box-shadow: 0 6px 28px var(--shadow); }
+  .site-card-header { padding: 18px 22px 12px; display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .site-card-name { font-weight: 600; font-size: 1rem; color: var(--ink); }
+  .site-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+  .site-tag { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 20px; }
+  .st-ow { background: rgba(26,107,120,0.12); color: var(--ocean); }          /* OW cert fine */
+  .st-best { background: rgba(59,184,196,0.14); color: var(--aqua); }         /* Best dive */
+  .st-drift { background: rgba(196,154,60,0.12); color: var(--gold); }        /* Drift dive */
+  .st-cavern { background: rgba(200,89,58,0.10); color: var(--coral); }       /* Cavern */
+  .st-shallow { background: rgba(74,107,114,0.10); color: var(--muted); }     /* Shallow */
+  .st-wall { background: rgba(26,107,120,0.18); color: var(--ocean-light); }  /* Wall */
+  .st-advanced { background: rgba(200,89,58,0.14); color: var(--coral); }     /* Advanced recommended */
+  .site-depth { font-size: 0.72rem; font-weight: 600; color: var(--ocean); background: var(--depth1); padding: 4px 12px; border-radius: 20px; }
+  .site-body { padding: 0 22px 18px; }
+  .site-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.65; margin-bottom: 12px; }
+  .site-tips { display: flex; flex-direction: column; gap: 5px; }
+  .site-tip { display: flex; gap: 8px; align-items: flex-start; font-size: 0.8rem; color: var(--ink); }
+  .site-tip::before { content: '→'; color: var(--ocean); font-size: 0.7rem; margin-top: 3px; flex-shrink: 0; }
+  .site-logistics { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--card-border); }
+  .site-log { font-size: 0.75rem; color: var(--muted); }
+  .site-log strong { color: var(--ink); }
+
+  /* ── OPERATOR CARDS ── */
+  .ops-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+  .op-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px 22px; transition: border-color 0.2s; }
+  .op-card:hover { border-color: var(--ocean); }
+  .op-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+  .op-name { font-weight: 600; font-size: 0.95rem; color: var(--ink); }
+  .op-tier { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 20px; }
+  .tier-top { background: rgba(196,154,60,0.15); color: var(--gold); }
+  .tier-solid { background: rgba(26,107,120,0.12); color: var(--ocean); }
+  .tier-value { background: rgba(59,184,196,0.12); color: var(--aqua); }
+  .op-location { font-size: 0.75rem; color: var(--muted); margin-bottom: 10px; }
+  .op-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
+  .op-details { display: flex; flex-direction: column; gap: 5px; }
+  .op-detail { display: flex; gap: 8px; align-items: flex-start; font-size: 0.79rem; color: var(--ink); }
+  .op-detail::before { content: '·'; color: var(--ocean); font-weight: 700; margin-top: 0px; flex-shrink: 0; }
+
+  /* ── HOTEL CARDS ── */
+  .hotels-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+  .hotel-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
+  .hotel-stripe { height: 4px; }
+  .hs-ocean { background: linear-gradient(90deg, var(--ocean), var(--aqua)); }
+  .hs-coral { background: linear-gradient(90deg, var(--coral), var(--gold)); }
+  .hs-gold { background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .hotel-body { padding: 18px 20px; }
+  .hotel-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+  .hotel-location { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ocean); margin-bottom: 8px; }
+  .hotel-stars { color: var(--gold); font-size: 0.72rem; margin-bottom: 8px; }
+  .hotel-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+  .hotel-tag { background: var(--section-alt); border-radius: 20px; padding: 2px 10px; font-size: 0.7rem; color: var(--muted); font-weight: 500; }
+  .hotel-desc { font-size: 0.81rem; color: var(--muted); line-height: 1.55; }
+  .hotel-price { font-size: 0.78rem; font-weight: 600; color: var(--ocean); margin-top: 10px; }
+  .hotel-pick { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin-top: 6px; }
+
+  /* ── TRANSPORT CARDS ── */
+  .transport-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 640px) { .transport-grid { grid-template-columns: 1fr; } }
+  .transport-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 18px 20px; }
+  .transport-route { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .transport-city { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); line-height: 1; }
+  .transport-arrow { color: var(--ocean); font-size: 1rem; flex: 1; text-align: center; }
+  .transport-meta { font-size: 0.75rem; color: var(--muted); margin-bottom: 10px; }
+  .transport-opts { display: flex; flex-direction: column; gap: 8px; }
+  .transport-opt { background: var(--section-alt); border-radius: 8px; padding: 9px 12px; font-size: 0.8rem; }
+  .transport-opt-mode { font-weight: 600; color: var(--ocean); margin-bottom: 2px; font-size: 0.78rem; }
+  .transport-opt-detail { color: var(--muted); font-size: 0.76rem; }
+
+  /* ── GEAR & COSTS ── */
+  .gear-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+  .gear-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px 22px; }
+  .gear-title { font-weight: 600; font-size: 0.88rem; color: var(--ink); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .gear-icon { font-size: 1.2rem; }
+  .gear-items { display: flex; flex-direction: column; gap: 6px; }
+  .gear-item { display: flex; gap: 9px; align-items: flex-start; font-size: 0.81rem; color: var(--ink); }
+  .gear-item::before { content: '✓'; color: var(--ocean); font-size: 0.72rem; margin-top: 3px; flex-shrink: 0; font-weight: 700; }
+  .gear-item.warn::before { content: '⚠'; color: var(--coral); }
+  .gear-item.must::before { content: '★'; color: var(--gold); }
+
+  /* ── COSTS TABLE ── */
+  .costs-wrapper { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+  th { text-align: left; padding: 11px 16px; background: var(--section-alt); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  td { padding: 10px 16px; border-bottom: 1px solid var(--card-border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td strong { color: var(--ink); }
+  .cost-total td { background: var(--depth1); font-weight: 600; border-top: 2px solid var(--ocean); }
+  .cost-total td strong { color: var(--ocean); font-size: 1rem; }
+
+  /* ── PRACTICAL INFO ── */
+  .practical-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+  .pcard { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px 22px; }
+  .pcard-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .pcard-icon { font-size: 1.5rem; }
+  .pcard-title { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--ink); }
+  .pcard-items { display: flex; flex-direction: column; gap: 8px; }
+  .pcard-item { display: flex; gap: 9px; align-items: flex-start; font-size: 0.82rem; color: var(--ink); }
+  .pcard-item .pi { color: var(--ocean); flex-shrink: 0; font-weight: 700; font-size: 0.78rem; margin-top: 2px; }
+
+  /* ── ADVANCED OW CALLOUT ── */
+  .aow-box {
+    background: linear-gradient(135deg, rgba(26,107,120,0.08), rgba(59,184,196,0.08));
+    border: 1.5px solid var(--ocean);
+    border-radius: 16px; padding: 28px 32px; margin: 32px 0;
+  }
+  .aow-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--ocean); margin-bottom: 6px; }
+  .aow-sub { font-size: 0.82rem; color: var(--muted); margin-bottom: 16px; }
+  .aow-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 580px) { .aow-grid { grid-template-columns: 1fr; } }
+  .aow-col-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ocean); margin-bottom: 8px; }
+  .aow-item { display: flex; gap: 8px; align-items: flex-start; font-size: 0.83rem; margin-bottom: 7px; }
+  .aow-item::before { content: '→'; color: var(--ocean); font-size: 0.7rem; margin-top: 3px; flex-shrink: 0; }
+
+  /* ── REGULATION CARD ── */
+  .reg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+  .reg-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px; padding: 16px 18px; text-align: center; }
+  .reg-icon { font-size: 2rem; margin-bottom: 8px; }
+  .reg-title { font-weight: 600; font-size: 0.85rem; color: var(--ink); margin-bottom: 4px; }
+  .reg-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+  .reg-card.warn { border-color: var(--coral); background: rgba(200,89,58,0.04); }
+  .reg-card.good { border-color: var(--ocean); background: var(--depth1); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--sand-dark); border-top: 1px solid var(--card-border); padding: 48px 28px; text-align: center; }
+  .footer-title { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--ocean); margin-bottom: 8px; }
+  .footer-note { font-size: 0.82rem; color: var(--muted); max-width: 520px; margin: 0 auto; line-height: 1.6; }
+
+  .text-muted { color: var(--muted); font-size: 0.84rem; }
+  .mt-8 { margin-top: 8px; }
+  .mt-16 { margin-top: 16px; }
+  .mt-24 { margin-top: 24px; }
+  .mt-32 { margin-top: 32px; }
+  section { scroll-margin-top: 62px; }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">🤿 Yucatán 2026</span>
+  <a href="#overview">Overview</a>
+  <a href="#booking">Book Now</a>
+  <a href="#itinerary">Itinerary</a>
+  <a href="#whalesharks">Whale Sharks</a>
+  <a href="#cenotes">Cenotes</a>
+  <a href="#cozumel">Cozumel</a>
+  <a href="#operators">Operators</a>
+  <a href="#lodging">Lodging</a>
+  <a href="#transport">Transport</a>
+  <a href="#gear">Gear &amp; Costs</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="overview">
+  <div class="hero-waves"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-deco"></div>
+  <div class="hero-badge">Solo Adventure · August 10–18, 2026</div>
+  <h1>Into the<br><em>Yucatán</em></h1>
+  <p class="hero-sub">Whale Sharks · Cenote Diving · Cozumel Reefs</p>
+  <div class="hero-meta">
+    <div class="hero-chip">🦈 Whale Shark Aggregation Peak</div>
+    <div class="hero-chip">🤿 PADI Open Water · Upgrading in Mexico</div>
+    <div class="hero-chip">🏝️ Holbox → Isla Mujeres → Tulum → Cozumel</div>
+    <div class="hero-chip">📅 8–9 Days · Solo from GDL</div>
+  </div>
+  <div class="hero-scroll">↓</div>
+</div>
+
+<!-- CONNECTOR BANNER -->
+<div class="connector">
+  <div class="connector-arrow">🔗</div>
+  <div class="connector-text">
+    <div class="connector-label">Continuing from</div>
+    <div class="connector-title">Mexico City + Guadalajara Wedding Trip · Jul 31 – Aug 9</div>
+    <div class="connector-detail">Peter flies home from GDL on Aug 9. You fly GDL → CUN the morning of August 10 and begin this leg solo. Return home CUN → EWR on Aug 18 (or Aug 19 with a buffer day in Cozumel).</div>
+  </div>
+  <div class="connector-chips">
+    <div class="connector-chip">GDL → CUN · Aug 10</div>
+    <div class="connector-chip">CUN → EWR · Aug 18–19</div>
+    <div class="connector-chip">Solo travel</div>
+  </div>
+</div>
+
+<!-- BOOKING CHECKLIST -->
+<section id="booking">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Critical First Step</span>
+      <h2 class="section-title">What to Book &amp; When</h2>
+      <span class="section-note">In order of urgency</span>
+    </div>
+    <p class="text-muted" style="margin-bottom:28px;">August is peak whale shark season and peak tourist season across the Yucatán Peninsula simultaneously. Whale shark tours cap out weeks in advance. Holbox accommodation is genuinely limited. Book the items below in order of their urgency label — the red ones should ideally be done <strong>now</strong> (April/May 2026), not in July.</p>
+
+    <div class="booking-grid">
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-now">Book Now · April/May</span>
+          <div class="booking-title">Flights</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">✈️</span>
+            <div><div class="bi-name">GDL → CUN · Aug 10</div><div class="bi-detail">Volaris or Viva Aerobus (1 stop via MEX typically). ~$80–$150. Also check Aeromexico. Book round-trip or as separate legs on Google Flights.</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">✈️</span>
+            <div><div class="bi-name">CUN → EWR · Aug 18 or 19</div><div class="bi-detail">American via Miami (MIA) or Dallas (DFW), United via Houston (IAH). ~$280–$450. Book Aug 19 if you want a full final day on Cozumel; Aug 18 afternoon is tight but workable.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-now">Book Now · April/May</span>
+          <div class="booking-title">Whale Shark Tours</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">🦈</span>
+            <div><div class="bi-name">Holbox Whale Shark Tour · Aug 11</div><div class="bi-detail">Tours depart at 6–7am. Max 2 swimmers per shark. Fill up 4–8 weeks in advance in August. Book through your hotel or directly with one of the operators in the Whale Shark section. ~$95–$130/person.</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">🦈</span>
+            <div><div class="bi-name">Isla Mujeres Whale Shark Tour · Aug 13</div><div class="bi-detail">Sea Passion is the top operator. Tours fill up similarly fast. Book alongside Holbox tour. ~$120–$145/person. Slightly longer boat ride to the aggregation zone.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-now">Book Now · April/May</span>
+          <div class="booking-title">Holbox Accommodation</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">🏨</span>
+            <div><div class="bi-name">Holbox Hotel · Aug 10–12 (2 nights)</div><div class="bi-detail">The island has limited hotels. August is peak. Book immediately. See Lodging section for specific picks. Best options are Casa Sandra (~$150/night) or Mango Holbox (~$100/night).</div></div>
+          </div>
+        </div>
+        <div class="booking-items" style="padding-top:0">
+          <div class="booking-item" style="padding: 0 20px 14px">
+            <span class="bi-icon">⚠️</span>
+            <div><div class="bi-name">No ATMs on Holbox (reliably)</div><div class="bi-detail">Withdraw enough cash in Cancún on Day 1 to cover your full Holbox stay: hotel, tours, food, tips. Budget at least 3,000–4,000 MXN in cash (~$175–230 USD).</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-soon">Book Soon · June</span>
+          <div class="booking-title">Cenote Diving Package</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">🤿</span>
+            <div><div class="bi-name">Koox Diving or Cenote Dive Center · Aug 14–15</div><div class="bi-detail">Book a 2-day cenote diving package (4 guided cavern dives across 2 different systems). Koox Diving is the strongest operator. Email them directly. ~$90–$130/day. See Operators section.</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">🎓</span>
+            <div><div class="bi-name">PADI Advanced OW (Optional) · Aug 14–16</div><div class="bi-detail">If upgrading your cert, discuss with the dive center when you book the cenote package — they can structure it as an Advanced OW course using the cenote dives. Opens up deeper sites on Cozumel. ~$280–$380 total. See full PADI section below.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-soon">Book Soon · June</span>
+          <div class="booking-title">Tulum &amp; Cozumel Hotels</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">🏨</span>
+            <div><div class="bi-name">Isla Mujeres Hotel · Aug 12–13 (1 night)</div><div class="bi-detail">Hotel Secreto (only 9 rooms — book early) or Ixchel Beach Hotel. ~$120–$230/night.</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">🏨</span>
+            <div><div class="bi-name">Tulum/Akumal Hotel · Aug 13–16 (3 nights)</div><div class="bi-detail">Tulum Pueblo (the town) for convenience to cenotes. Or Akumal Bay for sea turtles at your doorstep. ~$70–$130/night. See Lodging section.</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">🏨</span>
+            <div><div class="bi-name">Cozumel Hotel · Aug 16–18 (2 nights)</div><div class="bi-detail">Casa Mexicana or Blue Angel Resort (dive-integrated). ~$90–$150/night.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-header">
+          <span class="booking-urgency urg-later">Book Later · July</span>
+          <div class="booking-title">Cozumel Dive Operator</div>
+        </div>
+        <div class="booking-items">
+          <div class="booking-item">
+            <span class="bi-icon">🤿</span>
+            <div><div class="bi-name">Aldora Divers · Aug 17 (+ Aug 18 if staying)</div><div class="bi-detail">Aldora is widely considered the best on the island — max 4 divers per divemaster, exceptional guides, great equipment. Book 2–3 weeks ahead for their small-group spots. ~$85–$110 for a 2-tank morning boat. Email: info@aldora.com</div></div>
+          </div>
+          <div class="booking-item">
+            <span class="bi-icon">🏝️</span>
+            <div><div class="bi-name">Bioluminescence Kayak · Holbox · Aug 11 night</div><div class="bi-detail">Book through your hotel or a local tour desk on arrival. Doesn't need advance booking but is nice to arrange ahead. Check moon phase — Aug 2026 new moon is around Aug 23, so Aug 11 is still a fairly dark night (half moon approx). Worth going regardless.</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tip-box coral mt-24">
+      ⚠️ <strong>Mineral/Biodegradable Sunscreen is Mandatory:</strong> Chemical sunscreen (avobenzone, oxybenzone, octinoxate) is banned by Mexican law at cenotes and in the whale shark aggregation zone. You'll be turned away or fined. Bring mineral sunscreen (zinc oxide or titanium dioxide) from home — it's expensive and hard to find at Holbox or Tulum. Brands: Sun Bum Mineral, Badger, Raw Elements. For whale shark snorkeling, a rash guard is far better than any sunscreen.
+    </div>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<section id="itinerary">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Day by Day</span>
+      <h2 class="section-title">The Full Itinerary</h2>
+      <span class="section-note">Aug 10–18 · 9 days solo</span>
+    </div>
+
+    <div class="timeline">
+
+      <!-- DAY 1 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">10</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Monday</div>
+          <div class="day-location">GDL → CUN → Holbox</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Travel Day — Fly to Cancún, Transfer to Holbox</div>
+          <span class="day-tag tag-travel">Travel</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Morning: Friends drop you at GDL airport (or Uber, ~30–40 min from Zapopan). Fly GDL → CUN (~3–4 hrs with 1 stop, usually via MEX). Aim to land in Cancún by early-mid afternoon.</li>
+            <li><span class="dot">●</span> Cancún airport: <strong>Withdraw 3,500–4,500 MXN (~$200–265 USD) in cash from the airport ATM</strong> before leaving — Holbox has no reliable ATMs. Use a Banamex, HSBC, or BBVA machine; decline their exchange rate offer.</li>
+            <li><span class="dot">●</span> Transfer to Holbox via shuttle + ferry. Either take the ADO bus from the terminal to Chiquilá port (2.5–3 hrs, ~200 MXN) or book a private shuttle (~$45–60). Then the 10-minute ferry to Holbox (~45 MXN). Total: ~3 hours door to island.</li>
+            <li><span class="dot">●</span> Arrive Holbox by late afternoon. <strong>There are no cars on the island</strong> — everything moves by golf cart or foot. Your hotel will likely send a cart to the ferry dock to collect you.</li>
+            <li><span class="dot">●</span> Confirm your whale shark tour for tomorrow morning (departure is 6:30–7am — set your alarm). Get your gear ready, eat a good dinner (the seafood here is exceptional — grilled lobster, whole fish, ceviche), and sleep early.</li>
+          </ul>
+          <div class="tip-box">💡 The Chiquilá ferry runs until around 9pm. Don't miss the last ferry — there is literally nowhere to stay in Chiquilá. If your flight is significantly delayed, you may need a night in Cancún and an early start the next morning. Build a buffer in your flight choice.</div>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">11</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Tuesday</div>
+          <div class="day-location">Holbox</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Whale Shark Morning · Bioluminescence Night</div>
+          <span class="day-tag tag-whale">Whale Sharks</span>
+          <span class="day-tag tag-explore">Holbox</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> <strong>5:30–6am:</strong> Up early. Light breakfast (your tour operator will provide fruit/granola on the boat). Gather at the dock for your 6:30–7am departure.</li>
+            <li><span class="dot">●</span> <strong>The boat ride</strong> takes 60–90 minutes northeast to the feeding aggregation zone — where the Gulf of Mexico meets the Caribbean at Cabo Catoche. On a calm August morning the water here is emerald-green and warm (~29°C). Keep your eyes on the horizon: you'll start seeing fins — pectoral, dorsal, tail — before you enter the water. The scale is disorienting at first. These animals are 6–12 meters long.</li>
+            <li><span class="dot">●</span> <strong>In the water:</strong> Your guide positions you in front of the shark's path. You slide off the boat (no fins allowed per regulation), keep up with a relaxed freestyle stroke, and swim alongside the animal at the surface. Its mouth — a meter wide, opening and closing — filters thousands of liters of water per hour as it moves through a surface slick of fish spawn. The texture of its skin (white-spotted, rough as sandpaper) is what people remember most. Expect multiple swims with different animals. 30–60 minutes in the water total, in 2-at-a-time rotations.</li>
+            <li><span class="dot">●</span> Return to Holbox by late morning. Decompress. Eat. Nap. Rent a golf cart (~200 MXN for a few hours) and explore the island — Punta Mosquito mangroves, the pink flamingo lagoon at Yalahau (ask your hotel for a boat trip), the windswept north beach.</li>
+            <li><span class="dot">●</span> <strong>Evening (9–10pm):</strong> Bioluminescence kayak or boat tour. The dinoflagellates in the lagoon glow blue-green when disturbed — paddle through it and trails of light follow your hands and paddle. At mid-August (approximately half-moon) conditions are decent but not peak-peak. Still striking. Duration: ~1.5 hours. Book through your hotel on arrival for that evening.</li>
+          </ul>
+          <div class="tip-box aqua">🌊 <strong>What if conditions are rough?</strong> The aggregation exists regardless of weather, but tour boats are cancelled if swells exceed operator safety thresholds. This is rare in August but possible. A cancellation typically means a next-morning rebooking. This is exactly why you have Day 12 in Holbox as a buffer — and why having the second whale shark tour booked in Isla Mujeres gives you a genuine backup.</div>
+        </div>
+      </div>
+
+      <!-- DAY 3 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">12</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Wednesday</div>
+          <div class="day-location">Holbox → Isla Mujeres</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Holbox Second Morning · Transfer South</div>
+          <span class="day-tag tag-explore">Holbox</span>
+          <span class="day-tag tag-transit">Transit</span>
+          <div class="day-options">
+            <div class="day-options-title">⚡ Morning Choice — 2 Options</div>
+            <div class="option-item">
+              <span class="opt-label">A</span>
+              <span><strong>Second whale shark tour</strong> — if your Aug 11 tour was cancelled or you simply want a second swim (many people do). Same operators, same zone. This is the safest play if weather was a factor the day before. Means departing Holbox in the afternoon.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label gold">B</span>
+              <span><strong>Holbox morning explore</strong> — flamingo boat trip to Yalahau Lagoon (1.5 hrs, ~$20–30, organized through your hotel), light beach morning at Playa Holbox (the north beach is the best beach in the region, calm impossibly clear water, miles of pink-sand shoreline), or just decompress after two big days. Leave early afternoon.</span>
+            </div>
+          </div>
+          <ul class="day-items mt-16">
+            <li><span class="dot">●</span> Afternoon: Ferry back to Chiquilá, then shuttle or ADO bus south to Puerto Juárez / Cancún (~2.5–3 hrs), then Ultramar ferry to Isla Mujeres (25 min). Total ~3.5 hours of moving.</li>
+            <li><span class="dot">●</span> Arrive Isla Mujeres by late afternoon. Pick up golf cart rental near the ferry dock — it's the standard way to get around the 13km island. Check into your hotel.</li>
+            <li><span class="dot">●</span> Explore the island at sunset. Ride the golf cart to Punta Sur at the southern tip — lighthouse, sculpture garden, and the cliffs that drop into turquoise water. Then Playa Norte (north beach) for a sunset drink. The beach bars here are excellent.</li>
+            <li><span class="dot">●</span> Dinner in the pedestrian zona peatonal — the central strip has good seafood restaurants and a lively evening atmosphere. Early night before the second whale shark morning.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 4 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">13</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Thursday</div>
+          <div class="day-location">Isla Mujeres → Tulum</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Second Whale Shark Tour · Island Afternoon · Head South</div>
+          <span class="day-tag tag-whale">Whale Sharks</span>
+          <span class="day-tag tag-transit">Transit</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> <strong>5:30am:</strong> Early start. Sea Passion's tours depart from the marina at 6–6:30am sharp. Light breakfast on the boat.</li>
+            <li><span class="dot">●</span> Same aggregation zone as Holbox — slightly longer boat ride (~80 min northeast to Cabo Catoche). Same CONANP regulations (2 swimmers + guide, no fins, biodegradable sunscreen). The Isla Mujeres experience has the advantage of better-organized eco-tour infrastructure — most operators here are CONANP-certified guides who've been working the aggregation for years. Expect the same quality of experience, and this being your second swim, you'll be significantly more relaxed and able to just be present with the animal.</li>
+            <li><span class="dot">●</span> Back to island by 11:30am–12pm. Change, eat, and then:</li>
+          </ul>
+          <div class="day-block">
+            <div class="day-block-title">🏝️ Isla Mujeres Afternoon — 2–3 Hours</div>
+            <div class="option-item" style="margin-bottom:8px">
+              <span class="opt-label">1</span>
+              <span><strong>Playa Norte</strong> — the north beach. Waist-deep turquoise water so calm it looks like a lagoon. One of the best beaches in Mexico. Float for two hours.</span>
+            </div>
+            <div class="option-item" style="margin-bottom:8px">
+              <span class="opt-label gold">2</span>
+              <span><strong>Manchones reef snorkel</strong> — a short 10-min boat ride from town, Manchones is a healthy coral reef in 5–8m of water, accessible to snorkelers. Turtles, rays, parrotfish. Ask any tour kiosk on the dock. ~$25.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label coral">3</span>
+              <span><strong>El Garrafón Natural Reef Park</strong> — kayaking and snorkeling at the southern tip. Overpriced for what it is (admission ~$80) but the underwater sculpture museum nearby (MUSA — Museo Subacuático de Arte) is extraordinary if you want a unique snorkel experience.</span>
+            </div>
+          </div>
+          <ul class="day-items mt-16">
+            <li><span class="dot">●</span> <strong>Afternoon:</strong> Ultramar ferry back to Puerto Juárez. ADO bus from Cancún's ADO terminal to Tulum (~2 hrs, ~120 MXN / $7). Or book a shared shuttle (~$20) for door-to-door service to your hotel.</li>
+            <li><span class="dot">●</span> Arrive Tulum (Pueblo, not the beach zone) early evening. Check in. This is your cenote diving base for the next two days.</li>
+            <li><span class="dot">●</span> If you haven't already confirmed your diving logistics in detail: call or WhatsApp your dive operator tonight to confirm tomorrow's plan, departure time, and where to meet.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 5 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">14</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Friday</div>
+          <div class="day-location">Tulum · Cenotes</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">First Full Cenote Diving Day — Dos Ojos</div>
+          <span class="day-tag tag-dive">Cavern Diving</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> <strong>8am:</strong> Your guide picks you up and drives to the cenote system. Gear up — most operators provide 3mm wetsuits (the water is ~24°C and genuinely cool after 20 minutes underwater). You'll be grateful for it.</li>
+            <li><span class="dot">●</span> <strong>Dive 1 — Dos Ojos Sistema (Bat Cave section):</strong> Descend into a massive cenote pool, then follow your guide through the cavern entrance into the cave system. The Bat Cave section is lit by shafts of blue light from the cenote opening above — your eyes adjust slowly. Within 50 meters you're floating through a forest of stalactites and stalagmites in 50m+ horizontal visibility. The silence underground is total. The halocline — the shimmering distortion where fresh water sits above salt water — ripples above you like a mirage. Stay well within the light zone; your guide's light is your boundary. Depth: ~8–12m. Duration: 45–50 minutes.</li>
+            <li><span class="dot">●</span> Surface interval at the cenote. Snacks and water from the operator's cooler. Debrief with your guide.</li>
+            <li><span class="dot">●</span> <strong>Dive 2 — Dos Ojos Barbie Line:</strong> The second circuit of the system, slightly different route. Named for the color of the line markers. Different stalactite formations, a section where the ceiling opens to natural light and you can see the jungle above through a gap. Equally stunning.</li>
+            <li><span class="dot">●</span> Lunch in Tulum pueblo — there are excellent local places along the main road (Calle Osiris). Eat a proper meal; you'll have used more energy than you expect.</li>
+            <li><span class="dot">●</span> <strong>Dive 3 (afternoon) — Gran Cenote:</strong> An open-air cenote with beautiful natural light, max depth 8m, and resident turtles that surface to breathe amid the stalactites. This is a more relaxed, lighter dive after the Dos Ojos intensity. Excellent visibility. After two dark cavern dives, the lit open-cenote experience is a beautiful contrast. Also: snorkeling is available at Gran Cenote if you want to show a friend this place someday — it's accessible without any certification.</li>
+          </ul>
+          <div class="tip-box">💡 Three dives in a day is perfectly reasonable but you'll be more tired than you expect — cenote diving requires careful buoyancy control (the environments are fragile; touching anything is prohibited), which is mentally taxing. Drink water aggressively between dives. A large lunch before the afternoon dive helps significantly.</div>
+        </div>
+      </div>
+
+      <!-- DAY 6 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">15</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Saturday</div>
+          <div class="day-location">Tulum · Cenotes</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Second Cenote Day — Chac Mool + Tajma Ha (or PADI AOW Begins)</div>
+          <span class="day-tag tag-dive">Cavern Diving</span>
+          <div class="day-options">
+            <div class="day-options-title">🎓 Day 6 Decision — OW Diver or AOW Upgrade?</div>
+            <div class="option-item">
+              <span class="opt-label">A</span>
+              <span><strong>Continue as OW diver:</strong> Two more cenote dives in different systems. Chac Mool (halocline visible from the cavern zone at 5–6m — one of the most visually dramatic in the Tulum area) and Tajma Ha or Car Wash for variety. By end of today you'll have done 5 cavern dives across 4 distinct systems.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label coral">B</span>
+              <span><strong>Start PADI Advanced OW:</strong> If you decided to upgrade your cert (strongly recommended), today can be the first 2 dives of the AOW course. Your dive center guides you through the Deep Adventure Dive (descend to ~29–30m to witness the Angelita halocline from below the thermocline — the experience of a lifetime) and the Navigation Adventure Dive. This counts toward your AOW certification and opens Cozumel's deeper walls, the 30m Palancar Caves, and deeper sites globally. See the full AOW section below.</span>
+            </div>
+          </div>
+          <ul class="day-items mt-16">
+            <li><span class="dot">●</span> <strong>Akumal Bay side trip (afternoon):</strong> If you're based in or near Tulum and have a free afternoon, Akumal is 20 min north by car or colectivo. The bay has green sea turtles feeding on sea grass in 2–4m of water, visible by snorkeling directly from the beach (no boat, no ticket, just fins and a mask). 30–40 turtles in the bay at any given time. Free.</li>
+            <li><span class="dot">●</span> <strong>Tulum Ruins (optional sunset):</strong> The Mayan clifftop ruins are 15 min from Tulum pueblo by bicycle or taxi. Close at 5pm; get there by 3:30pm for the best light. One of the most photographed sites in Mexico, but genuinely impressive — the cliff over turquoise Caribbean water is real and remarkable.</li>
+            <li><span class="dot">●</span> Evening: Pack for tomorrow's transit to Cozumel. Early night if you have a morning dive on Cozumel Day 1.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DAY 7 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">16</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Sunday</div>
+          <div class="day-location">Tulum → Cozumel</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Transit to Cozumel · Optional Afternoon Checkout Dive</div>
+          <span class="day-tag tag-transit">Transit</span>
+          <span class="day-tag tag-dive">Cozumel</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> Morning: Check out and catch a colectivo or ADO bus north to Playa del Carmen (~45 min, ~60–80 MXN). Colectivos depart from the main Tulum road constantly and are the fastest option ($3).</li>
+            <li><span class="dot">●</span> <strong>Ultramar ferry from Playa del Carmen → Cozumel</strong> (45 min, ~$15 each way). Ferries run roughly every hour from PDC's main dock. The 45-minute crossing is usually smooth but can be choppy; take motion sickness medication if you're at all susceptible — Cozumel crossing is famously rough in afternoon wind conditions. Sit outside if the sea is calm.</li>
+            <li><span class="dot">●</span> Arrive Cozumel by early afternoon. Check into your hotel in San Miguel (the main town). Register with your dive operator for tomorrow — confirm the morning schedule, briefing time, and meeting point.</li>
+          </ul>
+          <div class="day-options">
+            <div class="day-options-title">🤿 Sunday Afternoon Option — Checkout Dive</div>
+            <div class="option-item">
+              <span class="opt-label">A</span>
+              <span><strong>Afternoon checkout dive:</strong> Ask your operator if they have an afternoon single-tank dive available. Many Cozumel shops run afternoon single-tank shallows — Columbia Shallows or El Cielo are perfect for an orientation dive. Gives you your buoyancy calibrated in Caribbean salt water after days in fresh-water cenotes (neutral buoyancy shifts between the two). A useful warmup before tomorrow's main dives.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label gold">B</span>
+              <span><strong>Rest and explore San Miguel:</strong> Walk the waterfront (Malecón), eat a long dinner at La Choza or Guido's, and get properly rested. Cozumel's diving happens at its best in the morning when conditions are calmest.</span>
+            </div>
+          </div>
+          <div class="tip-box aqua">🧭 <strong>Planning note for AOW students (Option B from Day 6):</strong> If you started the Advanced OW course at the cenotes, you need 3 more adventure dives to certify. Coordinate with your Cozumel dive operator to complete these during your Cozumel dives — a drift adventure dive on Santa Rosa Wall and an underwater photography adventure dive are natural choices that double as the best reefs on the island. Make sure both operators know the plan so your dive logs are correctly signed.</div>
+        </div>
+      </div>
+
+      <!-- DAY 8 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">17</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Monday</div>
+          <div class="day-location">Cozumel</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Full Cozumel Dive Day — Palancar + Santa Rosa Wall</div>
+          <span class="day-tag tag-dive">World-Class Reef</span>
+          <ul class="day-items">
+            <li><span class="dot">●</span> <strong>7:30–8am briefing</strong> at the dive shop. For Aldora or similar premium operators, your group is max 4 divers — you'll have an individualized predive briefing covering the specific sites, entry and exit procedures, hand signals, and what you're likely to encounter.</li>
+            <li><span class="dot">●</span> <strong>First dive — Palancar Horseshoe or Palancar Caves (OW: Horseshoe at 18m / AOW: Caves to 25–30m):</strong> The Horseshoe section is a series of massive coral buttresses rising from the sandy bottom, connected by swim-throughs at 12–18m. Purple sea fans the size of dining tables. Green turtles resting on coral heads. The reef density here is extraordinary — Cozumel's water clarity and coral health were largely protected from the El Niño bleaching events that damaged so much Caribbean reef because of the constant current keeping water temperatures lower than surrounding areas. You'll likely see spotted eagle rays, Caribbean reef fish in abundance, and if you're lucky, a hawksbill turtle actively feeding.</li>
+            <li><span class="dot">●</span> <strong>Surface interval</strong> on the boat. The crew provides water, juice, and snacks. You're drifting over the reef in the warm morning sun. It is, by most accounts, one of the more pleasant 45 minutes of rest available to a human being.</li>
+            <li><span class="dot">●</span> <strong>Second dive — Santa Rosa Wall:</strong> The current picks you up from the moment you descend, and you drift effortlessly along the top of a wall that drops to 40m+ into the blue. Your job is essentially to hover and observe. Black coral (white-living, dark skeleton) covers the wall face. Sponges in yellows, oranges, and reds. Eagle rays in formation. Depths at 15–20m along the wall crest — fully within OW limits, and more than enough to be overwhelming in the best sense.</li>
+            <li><span class="dot">●</span> Back at the dock by noon–12:30pm. Fill your tank for tomorrow if staying an extra day.</li>
+            <li><span class="dot">●</span> Afternoon: Explore San Miguel. The waterfront dive shops have good gear for sale if you want anything for home. Dinner at La Cocay (Cozumel's best restaurant, book ahead) or La Choza for traditional Yucatecan food (cochinita pibil, panuchos, sopa de lima).</li>
+          </ul>
+          <div class="tip-box">💡 <strong>No-fly interval:</strong> PADI guidelines recommend waiting 18–24 hours after the last dive before flying. Your flight home is Aug 18 evening or Aug 19. If flying Aug 18, your last dive must be no later than 10pm Aug 17 (e.g., afternoon dive on Aug 17 is fine; a morning dive on Aug 18 is fine if flying 6pm or later). Plan accordingly.</div>
+        </div>
+      </div>
+
+      <!-- DAY 9 -->
+      <div class="day-card">
+        <div class="day-date">
+          <div class="day-num">18</div>
+          <div class="day-month">Aug</div>
+          <div class="day-weekday">Tuesday</div>
+          <div class="day-location">Cozumel → CUN → EWR</div>
+        </div>
+        <div class="day-body">
+          <div class="day-title">Final Dives OR Fly Home</div>
+          <span class="day-tag tag-dive">Optional</span>
+          <span class="day-tag tag-travel">Travel</span>
+          <div class="day-options">
+            <div class="day-options-title">📅 Day 9 — Two Versions</div>
+            <div class="option-item">
+              <span class="opt-label">A · Fly Aug 18 Eve</span>
+              <span><strong>Morning dive (single tank), then home:</strong> One final morning dive — El Cielo (eagle rays + starfish shallow at 12m, perfect "send-off" dive) or Columbia Shallows. Ferry Cozumel → PDC (~45 min), ADO bus PDC → CUN airport (~1 hr). Total transit ~2.5 hours. Book a 6pm+ departure to give yourself adequate no-fly buffer and transit time. Arrive EWR by midnight–2am Aug 19.</span>
+            </div>
+            <div class="option-item">
+              <span class="opt-label gold">B · Fly Aug 19</span>
+              <span><strong>Full second Cozumel dive day, fly the following morning:</strong> Two more dives (El Cielo + Columbia Shallows or Yucab + Airplane Wreck). Fly Aug 19 with no rush — morning dives, afternoon ferry, evening flight, or morning Aug 19 departure from CUN. Recommended if your schedule allows — Cozumel is the rare reef destination where a second full day deepens rather than diminishes the experience.</span>
+            </div>
+          </div>
+          <ul class="day-items mt-16">
+            <li><span class="dot">●</span> <strong>Return routing:</strong> Cozumel → ferry to PDC → ADO to CUN terminal → home. The full transit is 2.5–3 hours. Don't underestimate the ADO bus timing from PDC to CUN — allow 90 min for that leg alone (traffic on the 307 highway). Arrive at CUN airport at least 3 hours before international departure.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHALE SHARKS -->
+<section id="whalesharks">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">The Main Event</span>
+      <h2 class="section-title">Whale Sharks — What to Know</h2>
+    </div>
+
+    <div class="exp-section">
+      <div class="exp-section-title">🦈 The Aggregation — Science &amp; Context <span class="exp-label el-ocean">Rhincodon typus</span></div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">The Afar — Cabo Catoche Aggregation</div>
+            <div class="site-tags">
+              <span class="site-tag st-best">World's Largest Aggregation</span>
+              <span class="site-tag st-shallow">Surface Feeding</span>
+              <span class="site-tag st-ow">Snorkel Only (No Scuba)</span>
+            </div>
+          </div>
+          <div class="site-depth">Peak: July–September</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The annual aggregation at Cabo Catoche — where the Gulf of Mexico meets the Caribbean Sea off the northern tip of the Yucatán — is the largest known gathering of whale sharks on Earth. Somewhere between 400–600 individuals, though some years over a thousand, converge to feed on the surface spawn of little tunny (tuna) and other fish. The aggregation was "discovered" by researchers in 2009 and CONANP (Mexico's protected areas agency) immediately put it under strict management. What this means practically: this is not a free-for-all snorkel. It's a carefully managed eco-tourism operation that is, by global diving standards, impressively well-run.</div>
+          <div class="site-tips">
+            <div class="site-tip">The sharks are feeding at the surface, mouths wide, filtering fish spawn. They are entirely focused on eating and are completely indifferent to your presence — not hostile, not curious, simply indifferent. This is simultaneously humbling and thrilling.</div>
+            <div class="site-tip">Only 2 swimmers + 1 guide in the water near each shark at any time. Your group rotates in pairs. You'll typically get 3–5 swims with different animals. Total in-water time: 30–60 minutes across the morning.</div>
+            <div class="site-tip">No scuba equipment allowed in the aggregation zone by CONANP regulation. Snorkel, mask, life vest, rash guard only. No fins during the shark swim (they can spook the animals or accidentally touch them). No touching the animals — ever.</div>
+            <div class="site-tip">The boat ride (60–90 min each way) passes through some of Mexico's most beautiful open water. On the way out in the morning the water is often glass-calm. Dolphins and flying fish are common sightings en route.</div>
+            <div class="site-tip">August is statistically the peak density month. The aggregation persists from June through September but mid-July through mid-August is when the most sharks are present simultaneously.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Location:</strong> ~60–80km northeast of Holbox / ~80km NE of Isla Mujeres</div>
+            <div class="site-log"><strong>Boat time:</strong> 60–90 min each way</div>
+            <div class="site-log"><strong>Price:</strong> $95–$145 USD (includes guide, boat, snorkel gear, vest, light food)</div>
+            <div class="site-log"><strong>Group size:</strong> Max 10–14 per boat (varies by operator)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Whale Shark Regulations -->
+    <div class="exp-section-title" style="font-size:1.2rem; margin-top:24px; margin-bottom:16px; padding-bottom:10px; border-bottom:1px solid var(--card-border);">📋 CONANP Regulations — Non-Negotiable</div>
+    <div class="reg-grid">
+      <div class="reg-card warn">
+        <div class="reg-icon">🧴</div>
+        <div class="reg-title">Biodegradable Sunscreen ONLY</div>
+        <div class="reg-text">Mexican law. Violators are fined. Chemical sunscreen (avobenzone, oxybenzone) banned. Bring mineral SPF from home. Or better: just wear a rash guard.</div>
+      </div>
+      <div class="reg-card warn">
+        <div class="reg-icon">🦶</div>
+        <div class="reg-title">No Fins in the Aggregation</div>
+        <div class="reg-text">Fins are removed before entering the water near the sharks. You must be comfortable swimming open water without them. All snorkel is done by body-to-body freestyle.</div>
+      </div>
+      <div class="reg-card warn">
+        <div class="reg-icon">🚫</div>
+        <div class="reg-title">No Touching Animals</div>
+        <div class="reg-text">Touching a whale shark is illegal and can result in immediate removal from the water and fines for the operator. Maintain 2m distance from the body, 3m from the tail.</div>
+      </div>
+      <div class="reg-card good">
+        <div class="reg-icon">👥</div>
+        <div class="reg-title">2 Swimmers Per Shark</div>
+        <div class="reg-text">Only 2 guests + 1 guide per shark at any time. The guide manages rotation. Respects the animals and means better, less crowded encounters for each person.</div>
+      </div>
+      <div class="reg-card good">
+        <div class="reg-icon">🎓</div>
+        <div class="reg-title">Certified Guide Required</div>
+        <div class="reg-text">All whale shark tour operators must be CONANP-licensed. This weeds out rogue operators. When booking, confirm CONANP certification of the guide.</div>
+      </div>
+      <div class="reg-card good">
+        <div class="reg-icon">📷</div>
+        <div class="reg-title">Photography Permitted</div>
+        <div class="reg-text">Camera, GoPro, and underwater housing fully allowed. No flash. Keep your camera close to your body — a wayward arm with a housing can spook an animal.</div>
+      </div>
+    </div>
+
+    <!-- Whale Shark Operators -->
+    <div class="exp-section mt-32">
+      <div class="exp-section-title">Whale Shark Operators <span class="exp-label el-aqua">Choose One Per Location</span></div>
+      <div class="ops-grid">
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Holbox Dream / Naked Holbox</div><span class="op-tier tier-solid">Holbox</span></div>
+          <div class="op-location">📍 Holbox Island · Book through your hotel</div>
+          <div class="op-desc">The majority of Holbox's whale shark tours run through hotel concierge arrangements with certified local captains. The island is small enough that your hotel will know the current best operators. Ask about CONANP certification and boat size (smaller = better).</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$95–$130/person</div>
+            <div class="op-detail">Includes: boat, guide, snorkel gear, vest, light breakfast</div>
+            <div class="op-detail">Group size: 8–14 per boat</div>
+          </div>
+        </div>
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Sea Passion Isla Mujeres</div><span class="op-tier tier-top">Top Rated · IM</span></div>
+          <div class="op-location">📍 Isla Mujeres Marina · seapassion.com.mx</div>
+          <div class="op-desc">One of the most consistently praised whale shark tour operators on the peninsula. Strong CONANP compliance, professional guides with deep knowledge of the aggregation behavior, small group boats. Book directly on their website. Fills up fast in August.</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$120–$145/person</div>
+            <div class="op-detail">Includes: full-day tour, snorkel gear, food, certified guide</div>
+            <div class="op-detail">Boat size: typically 10–12 people</div>
+            <div class="op-detail">Book: seapassion.com.mx at least 4–6 weeks ahead</div>
+          </div>
+        </div>
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Asterix Tours (Cancún-based)</div><span class="op-tier tier-value">Alternative</span></div>
+          <div class="op-location">📍 Cancún Marina / Puerto Juárez</div>
+          <div class="op-desc">Departing from Cancún rather than Isla Mujeres — slightly longer boat ride but a solid backup if Sea Passion is sold out. Well-regarded CONANP-certified operation. Useful if you're transiting through Cancún and want to skip the Isla Mujeres overnight.</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$110–$130/person</div>
+            <div class="op-detail">Website: asterix-tours.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENOTES -->
+<section id="cenotes">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Days 5–6 · Tulum Area</span>
+      <h2 class="section-title">Cenote Diving</h2>
+    </div>
+
+    <p class="text-muted" style="margin-bottom:20px;">Cenotes are sinkholes formed by the collapse of the limestone shelf that underlies the entire Yucatán Peninsula, exposing the underground river system known as the Sistema Sac Actun — at over 350km, the longest known underwater cave system on Earth. The water is a rain-fed freshwater lens floating over denser salt water that intrudes from the sea, creating the halocline. Visibility in these systems routinely exceeds 60m horizontally — clearer than any ocean you have dived or will dive. Diving in them is unlike anything in open water: silent, cathedral-like, cold, and profoundly disorienting in the best possible way.</p>
+
+    <!-- PADI Advanced OW Decision Box -->
+    <div class="aow-box">
+      <div class="aow-title">🎓 The PADI Advanced OW Decision</div>
+      <div class="aow-sub">Your current PADI OW cert limits recreational diving to 18m. Here's what that means in practice, and what you unlock by upgrading.</div>
+      <div class="aow-grid">
+        <div>
+          <div class="aow-col-title">What You Miss as OW</div>
+          <div class="aow-item">Angelita's full halocline layer at 29m — you can see it beginning from 18m, but the defining experience (descending through the thermocline into a "submerged cloud forest" of hydrogen sulfide mist) is only visible at 25–30m.</div>
+          <div class="aow-item">Palancar Caves in Cozumel — the most dramatic arch sections are 22–28m. Accessible as OW with a guide at some operators, but technically outside your autonomous limit.</div>
+          <div class="aow-item">Santa Rosa Wall's deeper coral structures. The wall crest is 15–18m (fine for OW), but the most impressive sponge gardens are at 22–30m.</div>
+          <div class="aow-item">Future dive destinations globally (Socorro Islands, Galápagos, Maldives) routinely have best-of sightings at 25–30m.</div>
+        </div>
+        <div>
+          <div class="aow-col-title">What the AOW Course Involves</div>
+          <div class="aow-item"><strong>5 dives over 2 days.</strong> Two mandatory adventure dives: Deep (to 30m) and Underwater Navigation. Three elective adventure dives of your choice.</div>
+          <div class="aow-item"><strong>In Tulum cenotes:</strong> Deep dive = Angelita (29–30m halocline). Navigation = cenote system. Electives: night dive, buoyancy, peak performance.</div>
+          <div class="aow-item"><strong>Then complete in Cozumel:</strong> 3 remaining adventure dives. Drift dive on Santa Rosa Wall would count perfectly. You finish the certification before leaving the island.</div>
+          <div class="aow-item"><strong>Cost:</strong> ~$280–$380 total across both operators. No additional materials needed beyond what your dive center provides.</div>
+          <div class="aow-item"><strong>Verdict:</strong> This is absolutely worth doing. You are literally in the best possible environment for the Deep Adventure Dive (Angelita), and the cert is permanent. Do it.</div>
+        </div>
+      </div>
+      <div class="tip-box aqua" style="margin-top:16px; margin-bottom:0">📋 <strong>Logistics note:</strong> Tell your cenote dive operator (Koox or Cenote Dive Center) at booking time that you want to complete your PADI AOW cert. They will structure the dive plan accordingly and liaise with your Cozumel operator for the remaining dives. Bring your OW certification card and dive log. The AOW cert card arrives via the PADI app typically within 24–48 hours of course completion.</div>
+    </div>
+
+    <!-- Cenote Sites -->
+    <div class="exp-section mt-32">
+      <div class="exp-section-title">🕳️ Cenote Dive Sites <span class="exp-label el-aqua">All within 15min of Tulum</span></div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Dos Ojos — "Two Eyes"</div>
+            <div class="site-tags">
+              <span class="site-tag st-best">Best Overall</span>
+              <span class="site-tag st-cavern">Cavern Zone</span>
+              <span class="site-tag st-ow">OW Cert Sufficient</span>
+            </div>
+          </div>
+          <div class="site-depth">Cavern: 8–12m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The most celebrated cenote dive on the peninsula and the correct choice for your first cenote experience. Part of the Sac Actun system — the same network of tunnels that stretches 350+ km underground beneath the Yucatán. The name comes from two connected surface pools that look like eyes from the air. The Bat Cave section (named for the fruit bats that roost in a dry side passage — you'll hear them but stay in the water) has one of the most extraordinary light effects in any cenote: shafts of blue-white light from the ceiling opening, diffused by particles in the water into visible beams, falling across stalactite formations. 50–60m horizontal visibility. Halocline visible as a shimmering lens above you in certain sections.</div>
+          <div class="site-tips">
+            <div class="site-tip">The Barbie Line (second circuit) offers genuinely different formations from the Bat Cave — do both if possible. Most cenote dive packages include two circuits at Dos Ojos as the morning dives.</div>
+            <div class="site-tip">Buoyancy control is critical. The silt on the floor is extremely fine — one poorly controlled fin kick creates a brown-out that takes 30+ minutes to settle and ruins the dive for everyone behind you. Your guide will emphasize this.</div>
+            <div class="site-tip">Water temperature: ~24°C. Wear the 3mm wetsuit. It feels cold initially but your guide knows the discomfort level changes by 20 minutes underwater.</div>
+            <div class="site-tip">Allow 45–55 minutes per circuit, plus 15 min surface interval between dives.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Entry fee:</strong> ~450 MXN park + dive shop fee (bundled in your dive package)</div>
+            <div class="site-log"><strong>Facilities:</strong> Parking, change rooms, restrooms, palapa rest area</div>
+            <div class="site-log"><strong>Crowds:</strong> Busiest on weekends — book weekday if possible (Aug 14 is a Friday, moderate)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Chac Mool</div>
+            <div class="site-tags">
+              <span class="site-tag st-best">Best Halocline</span>
+              <span class="site-tag st-cavern">Cavern Zone</span>
+              <span class="site-tag st-ow">OW Sufficient</span>
+            </div>
+          </div>
+          <div class="site-depth">3–8m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The halocline at Chac Mool is visible from the cavern zone at remarkably shallow depths — 5–6m — which means OW divers get the full optical experience without needing to go deep. The effect: you're hovering at 6m looking up at what appears to be a shimmering mercury ceiling separating you from the lighter fresh water above. Swim your hand through it and the distortion refracts light around your fingers. It's physically disorienting — your brain processes it as "surface" even though you're still clearly submerged. A photogenic swim-through passage connects the two cenote rooms.</div>
+          <div class="site-tips">
+            <div class="site-tip">Often paired with Dos Ojos as an afternoon second site — the two systems are different enough that there's no redundancy.</div>
+            <div class="site-tip">Natural light columns enter through a large open section, making this one of the more photogenic cenotes for GoPro footage.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Depth:</strong> 3–8m in cavern zone — most accessible cenote on the list</div>
+            <div class="site-log"><strong>Distance from Tulum:</strong> ~10 min by car north</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Angelita — "Little Angel"</div>
+            <div class="site-tags">
+              <span class="site-tag st-advanced">AOW Recommended</span>
+              <span class="site-tag st-best">Most Otherworldly</span>
+            </div>
+          </div>
+          <div class="site-depth">Cavern: 18m+ · Halocline: 29m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The defining singular cenote dive in Mexico, and the reason you want the PADI Advanced OW certification before this trip if at all possible. Angelita is a single open cenote pool that descends to 60m. At 29m, a thick layer of hydrogen sulfide gas — denser than both the fresh water above it and the salt water below — forms a white "cloud" that fills the entire width of the cenote. Submerged tree trunks protrude from this cloud like a drowned forest. The experience of descending through clear fresh water, then through the shimmering halocline, then into the white mist where the trees emerge from below, is unlike anything else accessible to divers. No current. No fish. Just silence, white, and dead wood. It reads as nightmare or paradise depending on temperament. Most divers report it as the most extraordinary thing they have ever seen underwater.</div>
+          <div class="site-tips">
+            <div class="site-tip"><strong>For OW divers:</strong> You can dive Angelita to 18m and see the halocline beginning to form. The mist layer is not visible from 18m — only from ~25m. If you're OW-only, some operators will take you to 18m with strict divemaster supervision. It's still a memorable dive but not the full experience.</div>
+            <div class="site-tip"><strong>For AOW divers or the AOW Deep Adventure Dive:</strong> This is the logical Deep Adventure Dive within the cert. Your instructor-guide takes you to 29–30m, through the thermocline, into the cloud. Legal, logged, unforgettable, and permanently unlocks your 30m recreational limit.</div>
+            <div class="site-tip">No swim-through tunnels — it's an open column, so claustrophobia is not a factor. The disorientation is optical/psychological, not physical.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Best experienced as:</strong> AOW Deep Adventure Dive or with Advanced cert</div>
+            <div class="site-log"><strong>Location:</strong> ~8 min from Tulum town</div>
+            <div class="site-log"><strong>Group size:</strong> Should be max 4 with operator</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Gran Cenote</div>
+            <div class="site-tags">
+              <span class="site-tag st-ow">Perfect for OW</span>
+              <span class="site-tag st-shallow">Max 8m</span>
+            </div>
+          </div>
+          <div class="site-depth">2–8m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The most accessible and photogenic open-air cenote near Tulum — partially open to the sky, partially covered by a low rock overhang draped in stalactites. Green sea turtles use this cenote for resting and occasionally surface to breathe among the rock formations. The light coming through the open section creates rainbow columns. Very shallow (max 8m) but extremely beautiful. Also available for snorkeling, which makes it your best option for showing the cenote world to any future dive-skeptical companions.</div>
+          <div class="site-tips">
+            <div class="site-tip">Perfect as a third, lighter dive after two Dos Ojos circuits — the shallowness and light are a refreshing contrast to the cave darkness.</div>
+            <div class="site-tip">Arrive early (before 9am) for the best turtle encounters — they're present all day but mornings are calmer and less crowded.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Distance from Tulum:</strong> 3km west on the road to Cobá</div>
+            <div class="site-log"><strong>Entry:</strong> ~200 MXN snorkel, dive package bundled with operator</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Tajma Ha</div>
+            <div class="site-tags">
+              <span class="site-tag st-cavern">Cavern Zone</span>
+              <span class="site-tag st-ow">OW Sufficient</span>
+            </div>
+          </div>
+          <div class="site-depth">6–10m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">Less visited than Dos Ojos but arguably more photogenic for stalactite formations — a dense forest of calcite columns, some over 10m tall, fills the cavern in formations more dramatic than most Gothic cathedrals. Very rarely crowded. A good alternative if Dos Ojos is at capacity (rare but possible on busy August weekends) or a strong complement as a second system on Day 6.</div>
+          <div class="site-tips">
+            <div class="site-tip">Often bundled with Dos Ojos by dive operators as a two-system day. Ask Koox Diving specifically about this combination.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Location:</strong> Near Dos Ojos · conveniently paired</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cenote Operators -->
+    <div class="exp-section mt-32">
+      <div class="exp-section-title">Cenote Dive Operators <span class="exp-label el-coral">Email Ahead · Book 6–8 Weeks Out</span></div>
+      <div class="ops-grid">
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Koox Diving</div><span class="op-tier tier-top">First Choice</span></div>
+          <div class="op-location">📍 Tulum Pueblo · kooxdiving.com</div>
+          <div class="op-desc">Koox is the most technically serious cenote dive operation in Tulum. Their guides have backgrounds in cave diving and technical diving — they are not hotel-desk tour sellers. Small groups (max 4), excellent equipment, and a deep understanding of the cave systems. If you're doing the PADI AOW cert, discuss it explicitly with them at booking; they have experience structuring the Deep Adventure Dive at Angelita specifically.</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$95–$130/day (2 guided cavern dives, equipment, park fees)</div>
+            <div class="op-detail">PADI AOW available: yes, coordinate at booking</div>
+            <div class="op-detail">Languages: English and Spanish</div>
+            <div class="op-detail">Contact: info@kooxdiving.com</div>
+          </div>
+        </div>
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Cenote Dive Center</div><span class="op-tier tier-solid">Specialist</span></div>
+          <div class="op-location">📍 Tulum Pueblo · cenotedivecenter.com</div>
+          <div class="op-desc">Cenotes-only operation — they do nothing else, which means total focus on what matters here. Highly recommended in the diving community for the quality of their cavern guides and their conservative, safety-first approach. Excellent for first-time cenote divers who want unhurried guidance.</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$90–$120/day</div>
+            <div class="op-detail">Specialty: introductory cavern dives, small groups</div>
+            <div class="op-detail">PADI courses: available, confirm at booking</div>
+          </div>
+        </div>
+        <div class="op-card">
+          <div class="op-top"><div class="op-name">Xibalba Dive Center</div><span class="op-tier tier-value">Also Recommended</span></div>
+          <div class="op-location">📍 Tulum Pueblo · xibalbadivecenter.com</div>
+          <div class="op-desc">Named for the Mayan underworld — appropriate. A well-regarded Tulum operation with strong guides and good equipment. Good backup if Koox is fully booked for your dates. Also offers PADI courses including the AOW and a dedicated Cavern Diver specialty.</div>
+          <div class="op-details">
+            <div class="op-detail">Price: ~$85–$110/day</div>
+            <div class="op-detail">Cavern Diver specialty course also available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COZUMEL -->
+<section id="cozumel">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Days 7–9 · The Reef</span>
+      <h2 class="section-title">Cozumel Reefs</h2>
+    </div>
+
+    <p class="text-muted" style="margin-bottom:20px;">Cozumel's reefs are part of the Mesoamerican Barrier Reef — the second largest barrier reef system in the world, stretching from Mexico's Yucatán coast south to Belize, Honduras, and Guatemala. The Cozumel section, protected as a Marine Park since 1980, is among the healthiest coral environments in the Caribbean: the constant northward current keeps water temperatures cooler than surrounding areas, limiting bleaching events, while the same current creates the drift diving conditions that make Cozumel famous. You don't swim against it — you let it carry you along the reef face at 0.5–1 knot, hovering in mid-water while the coral scrolls past. It is, once you adjust to the technique, the most relaxed and natural way to dive.</p>
+
+    <div class="tip-box gold">🎓 <strong>If you completed your AOW at the cenotes:</strong> You now dive to 30m. This opens Palancar Caves (22–28m), deeper Santa Rosa Wall structures, and gives every future dive worldwide the full 30m range. You also have a Drift Adventure Dive logged, meaning your divemaster in Cozumel will immediately trust your open-water current experience. Your confidence level in the water will be noticeably higher on Day 7 versus Day 1 — four cenote dives in intimate environments is the best possible open-water buoyancy training that exists.
+    </div>
+
+    <div class="exp-section mt-32">
+      <div class="exp-section-title">🪸 Cozumel Dive Sites <span class="exp-label el-ocean">Mesoamerican Barrier Reef</span></div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">El Cielo — "The Sky"</div>
+            <div class="site-tags">
+              <span class="site-tag st-ow">OW Cert Perfect</span>
+              <span class="site-tag st-shallow">Shallow · 12–15m</span>
+              <span class="site-tag st-best">Don't Miss</span>
+            </div>
+          </div>
+          <div class="site-depth">10–15m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The site is named for the eagle rays that cruise above the sandy bottom in loose formation — from below, they look like birds against a bright ceiling, hence "the sky." The bottom itself is a wide sandy expanse studded with giant starfish, with cleaning stations where turtles hover while wrasse fish pick parasites from their shells. Nurse sharks rest in sandy pockets under coral heads. Despite being one of Cozumel's shallowest and "easiest" dives, it is consistently listed among divers' most memorable experiences on the island — because the marine density is extraordinary and the eagle rays are reliably present. A perfect final dive before your last transit day.</div>
+          <div class="site-tips">
+            <div class="site-tip">Morning dives have the best eagle ray activity. The rays are feeding on sand-dwelling prey in the low-current early hours.</div>
+            <div class="site-tip">Bring extra air — you'll be tempted to stay much longer than your plan. The shallow depth means longer bottom time before reaching NDL (No Decompression Limit).</div>
+            <div class="site-tip">Good light for photography — the sandy bottom reflects light beautifully and the open layout means wide-angle shots of rays and turtles are easier to compose than on a wall.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Current:</strong> Light to moderate drift — good intro to Cozumel current</div>
+            <div class="site-log"><strong>Visibility:</strong> 25–40m</div>
+            <div class="site-log"><strong>Best for:</strong> All levels; first Cozumel dive, or final dive before flying</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Palancar Horseshoe + Palancar Caves</div>
+            <div class="site-tags">
+              <span class="site-tag st-best">World Class</span>
+              <span class="site-tag st-ow">Horseshoe: OW Fine</span>
+              <span class="site-tag st-advanced">Caves: AOW Recommended</span>
+              <span class="site-tag st-drift">Drift</span>
+            </div>
+          </div>
+          <div class="site-depth">Horseshoe: 12–20m · Caves: 20–30m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The most iconic dive site in Cozumel and one of the most celebrated in the Americas. The Horseshoe section is exactly as named — a horseshoe-shaped formation of coral pillars and buttresses rising from 20m to near-surface, connected by swim-throughs and arched passageways. Purple sea fans 2m across. Green turtles resting on coral heads in water so clear you can see them from the surface. Spotted eagle rays in V-formation. At 18m you are fully in the OW comfort zone. The Caves section drops to 22–30m through dramatic undercuts, overhangs, and passages — best appreciated with the AOW depth certification and previous cenote experience with enclosed-space buoyancy control.</div>
+          <div class="site-tips">
+            <div class="site-tip">The swim-throughs at Horseshoe are at 14–16m — no overhead obstruction, full daylight on both sides. Your cenote experience will have fully prepared your comfort level for these.</div>
+            <div class="site-tip">Cozumel drift diving: the guide drops first, the group descends and immediately begins drifting in the current. Keep your group tight for the first 3–4 minutes until everyone is neutrally buoyant and moving at the same speed as the current. Then it becomes effortless.</div>
+            <div class="site-tip">The coral health here is striking compared to Florida or the Bahamas — large brain corals, extensive elkhorn coral, pristine sea fans. The current that makes drift diving necessary also keeps the reef free of sediment and well-oxygenated.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Current:</strong> Moderate to strong northward drift</div>
+            <div class="site-log"><strong>Visibility:</strong> 30–50m typically</div>
+            <div class="site-log"><strong>Best time:</strong> Morning when current is most predictable</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Santa Rosa Wall</div>
+            <div class="site-tags">
+              <span class="site-tag st-wall">Wall Dive</span>
+              <span class="site-tag st-drift">Strong Drift</span>
+              <span class="site-tag st-ow">Top of Wall: OW Fine</span>
+              <span class="site-tag st-best">The Classic</span>
+            </div>
+          </div>
+          <div class="site-depth">Wall crest: 15–20m · Wall face: to 40m+</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The wall that defines what Cozumel wall diving means. Santa Rosa drops vertically from the reef crest (at about 15–20m) to 500m+ into the Cozumel Channel. You don't go to 500m — you glide along the upper face at 15–20m while the wall falls away beneath you into blue-black nothing. The face is heavily colonized: black coral trees (white-living, dark skeleton once dead — illegal to collect), giant yellow barrel sponges, orange elephant ear sponges, and purple sea fans in every direction. The strong northward current here means you cover significant distance — 300–500m of reef in a single dive. This is the drift diving experience at its most elemental.</div>
+          <div class="site-tips">
+            <div class="site-tip">The current on Santa Rosa is among the strongest on the island — moderate to strong on most days, strong to very strong when conditions run. Your divemaster will brief you on the day's current level and adjust the dive plan accordingly.</div>
+            <div class="site-tip">Stay close to the wall face — drifting too far off the wall puts you in stronger open-water current and separates you from your group. Use the wall's edge as a reference point for horizontal position.</div>
+            <div class="site-tip">AOW's Drift Adventure Dive would be ideal here — it's specifically designed for strong-current environments and counts toward your certification.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Current:</strong> Strong — best for intermediate/advanced OW and AOW divers</div>
+            <div class="site-log"><strong>Pickup:</strong> Driftboat pickup — the boat follows the group's surface marker buoy (SMB) along the wall. The divemaster deploys the SMB at the end of the dive for the boat to locate you.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Columbia Shallows</div>
+            <div class="site-tags">
+              <span class="site-tag st-ow">Perfect for OW</span>
+              <span class="site-tag st-best">Best Marine Density</span>
+              <span class="site-tag st-shallow">8–15m</span>
+            </div>
+          </div>
+          <div class="site-depth">8–15m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">The shallow counterpart to the deeper Columbia section, and arguably the most species-rich dive on the island for sheer number of encounters per minute. Sea turtles are almost guaranteed — sometimes 5–10 in a single dive, resting, feeding, or swimming in the current alongside you. Nurse sharks sleep under coral ledges. The reef structure is less dramatic than Palancar but the animal activity is higher. A particularly good dive for photography. The "shallows" designation makes it sound unimpressive; it is not. This is what healthy Caribbean reef looked like everywhere 50 years ago.</div>
+          <div class="site-tips">
+            <div class="site-tip">Excellent combination with El Cielo as a two-tank morning at the same southern end of the island — similar depth profile means no issues with air and NDL management across both dives.</div>
+            <div class="site-tip">Green and hawksbill turtles both present — hawksbill turtles, which eat sponges from the reef face, are actually more common at Cozumel than anywhere else in the Caribbean due to the reef density.</div>
+          </div>
+          <div class="site-logistics">
+            <div class="site-log"><strong>Current:</strong> Light to moderate — accessible to all OW levels</div>
+            <div class="site-log"><strong>Best pairing:</strong> El Cielo (same area, excellent 2-tank morning)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-card">
+        <div class="site-card-header">
+          <div>
+            <div class="site-card-name">Airplane Wreck — Convair 440</div>
+            <div class="site-tags">
+              <span class="site-tag st-shallow">3–5m</span>
+              <span class="site-tag st-ow">All Levels</span>
+            </div>
+          </div>
+          <div class="site-depth">3–5m</div>
+        </div>
+        <div class="site-body">
+          <div class="site-desc">A 40-passenger Convair 440 propeller aircraft deliberately sunk in 1977 for the film "Survive II" and left as an artificial reef. It sits in 3–5m of water visible from the surface in high visibility, its fuselage colonized by coral and sponges. More photogenic and unusual than ecologically significant, but a fun and completely different dive experience to end a Cozumel trip with — snorkel directly from the shore, or include it as part of a shallow afternoon dive. No current, no complexity, just a surreal aircraft on a Caribbean reef floor.</div>
+          <div class="site-tips">
+            <div class="site-tip">Can be done as a solo snorkel from the hotel dock area near Villablanca — no dive operator needed. Or include it as a leisure dive on your final morning before transit.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPERATORS: COZUMEL -->
+<section id="operators">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Who to Dive With</span>
+      <h2 class="section-title">Cozumel Dive Operators</h2>
+    </div>
+    <p class="text-muted" style="margin-bottom:24px;">The quality difference between operators in Cozumel is significant. The best ones have small groups (4 or fewer per divemaster), experienced guides who know every fish and coral formation by sight, well-maintained current equipment, and enough surface support that no one is left behind. The worst are cattle-boat operations with 12 divers per divemaster and rusty BCs. Price is a reasonable (not perfect) guide. Aldora is the gold standard for a reason.</p>
+    <div class="ops-grid">
+      <div class="op-card">
+        <div class="op-top"><div class="op-name">Aldora Divers</div><span class="op-tier tier-top">Best on Island</span></div>
+        <div class="op-location">📍 San Miguel, Cozumel · aldora.com</div>
+        <div class="op-desc">Consistently ranked the top dive operation on Cozumel by the global dive community. Max 4 divers per divemaster — non-negotiable. Their guides have decades of experience on these specific reefs. They carry excellent equipment and run a highly professional briefing and underwater protocol. More expensive, but the experience is in a different category from typical Cozumel operations. Book by email directly: info@aldora.com</div>
+        <div class="op-details">
+          <div class="op-detail">Price: ~$100–$115/person for 2-tank morning boat</div>
+          <div class="op-detail">Group: Max 4 divers per guide (strictly enforced)</div>
+          <div class="op-detail">Equipment: Full rental available, top condition</div>
+          <div class="op-detail">PADI AOW adventure dives: available — confirm at booking</div>
+          <div class="op-detail">Book: email info@aldora.com 3–4 weeks ahead</div>
+        </div>
+      </div>
+      <div class="op-card">
+        <div class="op-top"><div class="op-name">Deep Blue Cozumel</div><span class="op-tier tier-solid">Excellent</span></div>
+        <div class="op-location">📍 San Miguel Waterfront · deepbluecozumel.com</div>
+        <div class="op-desc">Consistent quality, small groups (max 6), knowledgeable guides. A strong alternative to Aldora if Aldora is fully booked for your dates. Particularly good for technical diver equipment and serious OW/AOW education alongside fun diving.</div>
+        <div class="op-details">
+          <div class="op-detail">Price: ~$85–$105/person for 2-tank boat</div>
+          <div class="op-detail">Group: Max 6 per guide</div>
+          <div class="op-detail">PADI courses: full range available</div>
+        </div>
+      </div>
+      <div class="op-card">
+        <div class="op-top"><div class="op-name">Blue Angel Dive Shop</div><span class="op-tier tier-solid">Dive Hotel Option</span></div>
+        <div class="op-location">📍 Blue Angel Resort, Cozumel · blueangel.com.mx</div>
+        <div class="op-desc">Attached to the Blue Angel Resort. If you stay at the hotel, diving is seamlessly integrated — walk from room to dock to water. Good value package deals for accommodation + diving. Quality is solid if not quite Aldora-level. Best for convenience and package pricing if you want accommodation and diving bundled.</div>
+        <div class="op-details">
+          <div class="op-detail">Price: ~$75–$90/person; package deals with hotel stay</div>
+          <div class="op-detail">Advantage: hotel + dive integrated, no transport needed</div>
+        </div>
+      </div>
+      <div class="op-card">
+        <div class="op-top"><div class="op-name">Dive Paradise Cozumel</div><span class="op-tier tier-value">High Volume / Value</span></div>
+        <div class="op-location">📍 Main waterfront · diveparadise.com</div>
+        <div class="op-desc">One of the largest operations on the island — multiple daily boats across all skill levels. Larger groups but competitive pricing and reliable operations. Good choice if you need last-minute availability or if budget is a priority. Quality is good but not as intimate as Aldora.</div>
+        <div class="op-details">
+          <div class="op-detail">Price: ~$65–$85/person</div>
+          <div class="op-detail">Good for: last-minute bookings, budget travelers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LODGING -->
+<section id="lodging">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Where to Sleep</span>
+      <h2 class="section-title">Lodging by Stop</h2>
+    </div>
+
+    <!-- Holbox -->
+    <div class="exp-section-title" style="font-size:1.2rem; padding-bottom:10px; border-bottom:1px solid var(--card-border); margin-bottom:18px;">🏝️ Holbox · 2 Nights (Aug 10–12)</div>
+    <div class="hotels-grid" style="margin-bottom:32px;">
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-ocean"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Casa Sandra</div>
+          <div class="hotel-location">Holbox Island · Beachfront</div>
+          <div class="hotel-stars">★★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Boutique</span><span class="hotel-tag">Beachfront</span><span class="hotel-tag">Beautiful</span></div>
+          <div class="hotel-desc">The premier boutique hotel on Holbox. Exceptional design, directly on the north beach, excellent restaurant, and a genuinely luxurious experience for an island with limited infrastructure. Limited rooms — books early.</div>
+          <div class="hotel-price">💰 ~$150–$220/night</div>
+          <div class="hotel-pick">⭐ Best Overall on Holbox</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-gold"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Mango Holbox</div>
+          <div class="hotel-location">Holbox Island · Residential Area</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Mid-range</span><span class="hotel-tag">Pool</span><span class="hotel-tag">Good Value</span></div>
+          <div class="hotel-desc">Solid, clean, and comfortable mid-range option with a pool. 5 min walk to the beach. Good breakfast. More affordable than Casa Sandra without sacrificing the essentials. Reliably positive reviews.</div>
+          <div class="hotel-price">💰 ~$90–$130/night</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-coral"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Selina Holbox</div>
+          <div class="hotel-location">Holbox Island</div>
+          <div class="hotel-stars">★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Social</span><span class="hotel-tag">Co-working</span><span class="hotel-tag">Budget-friendly</span></div>
+          <div class="hotel-desc">Part of the Selina chain — private rooms with hostel-style social areas. Good if you want to meet other travelers. Not for everyone's solo trip style, but a legitimate option at a lower price point.</div>
+          <div class="hotel-price">💰 ~$55–$85/private room</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Isla Mujeres -->
+    <div class="exp-section-title" style="font-size:1.2rem; padding-bottom:10px; border-bottom:1px solid var(--card-border); margin-bottom:18px;">🏝️ Isla Mujeres · 1 Night (Aug 12–13)</div>
+    <div class="hotels-grid" style="margin-bottom:32px;">
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-ocean"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Hotel Secreto</div>
+          <div class="hotel-location">Isla Mujeres · Half Moon Bay</div>
+          <div class="hotel-stars">★★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Only 9 rooms</span><span class="hotel-tag">Boutique</span><span class="hotel-tag">Stunning</span></div>
+          <div class="hotel-desc">Extraordinary small hotel in a quiet cove on the northern tip of Isla Mujeres. Just 9 rooms, each with views of the calm bay. Book immediately if you want this — it's the best on the island and genuinely sells out months ahead in August.</div>
+          <div class="hotel-price">💰 ~$180–$260/night</div>
+          <div class="hotel-pick">⭐ Book Immediately</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-gold"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Ixchel Beach Hotel</div>
+          <div class="hotel-location">Isla Mujeres · Playa Norte</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Beachfront</span><span class="hotel-tag">Pool</span><span class="hotel-tag">Restaurant</span></div>
+          <div class="hotel-desc">Good mid-range option directly on Playa Norte — the best beach on the island. More rooms available than Hotel Secreto; a reliable fallback that's still well-located for the whale shark departure at 6am.</div>
+          <div class="hotel-price">💰 ~$110–$160/night</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-coral"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">La Joya Isla Mujeres</div>
+          <div class="hotel-location">Isla Mujeres · Pueblo</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Boutique</span><span class="hotel-tag">Central</span><span class="hotel-tag">Value</span></div>
+          <div class="hotel-desc">Charming boutique in the main town area. Well-designed rooms, good breakfast, easy walking distance to the ferry dock, restaurants, and whale shark tour meeting points.</div>
+          <div class="hotel-price">💰 ~$100–$140/night</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tulum/Akumal -->
+    <div class="exp-section-title" style="font-size:1.2rem; padding-bottom:10px; border-bottom:1px solid var(--card-border); margin-bottom:18px;">🕳️ Tulum / Akumal · 3 Nights (Aug 13–16)</div>
+    <div class="hotels-grid" style="margin-bottom:32px;">
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-ocean"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Las Casitas Akumal</div>
+          <div class="hotel-location">Akumal Bay (20 min north of Tulum)</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Sea Turtles At Beach</span><span class="hotel-tag">Quiet</span><span class="hotel-tag">Snorkeling</span></div>
+          <div class="hotel-desc">On the bay where 30–40 sea turtles feed daily in the shallows. Snorkel from the beach with turtles every morning. Slightly further from cenotes (25–30 min drive) but the setting is exceptional. The small extra distance is worth serious consideration.</div>
+          <div class="hotel-price">💰 ~$110–$160/night</div>
+          <div class="hotel-pick">⭐ Best Setting for Divers</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-gold"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Hotel Posada del Sol</div>
+          <div class="hotel-location">Tulum Pueblo</div>
+          <div class="hotel-stars">★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Simple</span><span class="hotel-tag">Central</span><span class="hotel-tag">Good Value</span></div>
+          <div class="hotel-desc">Simple, clean, and well-located in Tulum Pueblo (the town, not the overpriced beach zone). Walking distance to the town's best taquierías and close to the cenote highway. Your dive operators will likely pick up from here.</div>
+          <div class="hotel-price">💰 ~$65–$95/night</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-coral"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Nomads Tulum</div>
+          <div class="hotel-location">Tulum Pueblo</div>
+          <div class="hotel-stars">★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Social</span><span class="hotel-tag">Pool</span><span class="hotel-tag">Co-working</span></div>
+          <div class="hotel-desc">Boutique hotel/hostel hybrid with private rooms. Good social vibe if you want to meet other divers and travelers passing through. Better designed and more comfortable than a typical hostel — not remotely basic.</div>
+          <div class="hotel-price">💰 ~$75–$110/night private</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cozumel -->
+    <div class="exp-section-title" style="font-size:1.2rem; padding-bottom:10px; border-bottom:1px solid var(--card-border); margin-bottom:18px;">🪸 Cozumel · 2–3 Nights (Aug 16–18/19)</div>
+    <div class="hotels-grid">
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-ocean"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Casa Mexicana</div>
+          <div class="hotel-location">San Miguel Waterfront</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Waterfront</span><span class="hotel-tag">Boutique</span><span class="hotel-tag">Central</span></div>
+          <div class="hotel-desc">Charming boutique right on the Malecón (waterfront boulevard) in the center of San Miguel. Excellent value for the location and quality. Easy walk to all dive shops, the ferry dock, and the best restaurants. Top pick for non-package Cozumel stays.</div>
+          <div class="hotel-price">💰 ~$95–$145/night</div>
+          <div class="hotel-pick">⭐ Best Overall Pick</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-gold"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Blue Angel Resort</div>
+          <div class="hotel-location">South of San Miguel · Oceanfront</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Dive-integrated</span><span class="hotel-tag">Own Dock</span><span class="hotel-tag">Packages</span></div>
+          <div class="hotel-desc">Attached to Blue Angel Dive Shop — their dock is literally steps from your room. If you're prioritizing diving above all else, the seamless integration (wake up, walk to dock, dive, eat, repeat) is a genuine quality-of-life advantage. Packages with lodging + diving offer reasonable value.</div>
+          <div class="hotel-price">💰 ~$90–$135/night; package deals available</div>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-stripe hs-coral"></div>
+        <div class="hotel-body">
+          <div class="hotel-name">Hacienda San Miguel</div>
+          <div class="hotel-location">San Miguel Pueblo</div>
+          <div class="hotel-stars">★★★★</div>
+          <div class="hotel-tags"><span class="hotel-tag">Charming</span><span class="hotel-tag">Garden</span><span class="hotel-tag">Quiet</span></div>
+          <div class="hotel-desc">A lovely colonial-style hacienda one block from the waterfront. Beautiful garden courtyard, well-appointed rooms, very quiet despite central location. A great option if you want a pleasant non-dive-themed hotel base.</div>
+          <div class="hotel-price">💰 ~$85–$125/night</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPORT -->
+<section id="transport">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Moving Between Stops</span>
+      <h2 class="section-title">Transportation</h2>
+    </div>
+
+    <div class="transport-grid">
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">GDL</div><div style="font-size:0.7rem;color:var(--muted)">Guadalajara</div></div>
+          <div class="transport-arrow">✈ ──</div>
+          <div style="text-align:right"><div class="transport-city">CUN</div><div style="font-size:0.7rem;color:var(--muted)">Cancún</div></div>
+        </div>
+        <div class="transport-meta">📅 Monday August 10 · ~3–4 hrs with 1 stop</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">✈ Volaris / Viva Aerobus</div><div class="transport-opt-detail">Most affordable. Usually via MEX. ~$80–$150. Book now.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">✈ Aeromexico</div><div class="transport-opt-detail">More expensive (~$120–$200) but cleaner connections and bag policies.</div></div>
+        </div>
+      </div>
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">CUN</div></div>
+          <div class="transport-arrow">🚐 ──</div>
+          <div style="text-align:right"><div class="transport-city">Holbox</div></div>
+        </div>
+        <div class="transport-meta">Same day Aug 10 · ~3–3.5 hrs total</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">🚌 ADO Bus → Chiquilá Ferry</div><div class="transport-opt-detail">ADO from CUN airport terminal to Chiquilá (~2.5 hrs, ~200 MXN). Then 10-min ferry to Holbox (~45 MXN). Budget and reliable. Buses roughly every 2 hrs.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">🚐 Private Shuttle → Ferry</div><div class="transport-opt-detail">Shared shuttle services (~$40–60/person) run door-to-Chiquilá-dock transfers. More comfortable. Book through your hotel or holboxferry.com.</div></div>
+        </div>
+      </div>
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">Holbox</div></div>
+          <div class="transport-arrow">🚐 ──</div>
+          <div style="text-align:right"><div class="transport-city">Isla Mujeres</div></div>
+        </div>
+        <div class="transport-meta">Aug 12 afternoon · ~3–3.5 hrs total</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">⛴ Ferry → Shuttle → Ultramar Ferry</div><div class="transport-opt-detail">Holbox ferry to Chiquilá → shuttle or ADO to Puerto Juárez (~2.5 hrs) → Ultramar ferry to Isla Mujeres (25 min, ~50 MXN). Ferries run until 8:30pm from Puerto Juárez.</div></div>
+        </div>
+      </div>
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">Isla Mujeres</div></div>
+          <div class="transport-arrow">🚌 ──</div>
+          <div style="text-align:right"><div class="transport-city">Tulum</div></div>
+        </div>
+        <div class="transport-meta">Aug 13 afternoon · ~2.5 hrs</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">⛴ Ultramar → ADO/Shuttle</div><div class="transport-opt-detail">Ferry to Puerto Juárez, then ADO bus from Cancún terminal to Tulum (~120 MXN, 2 hrs). Or shared shuttle service (~$20) door-to-door.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">🚕 Private Transfer</div><div class="transport-opt-detail">~$60–80 for a private car from Cancún ferry dock to Tulum. Most direct if you have dive gear bags to manage.</div></div>
+        </div>
+      </div>
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">Tulum</div></div>
+          <div class="transport-arrow">⛴ ──</div>
+          <div style="text-align:right"><div class="transport-city">Cozumel</div></div>
+        </div>
+        <div class="transport-meta">Aug 16 · ~1.5 hrs total</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">🚌 Colectivo → Ultramar Ferry</div><div class="transport-opt-detail">Shared colectivo minivan Tulum → Playa del Carmen (~45 min, ~60 MXN, departs from the main road constantly). Then Ultramar ferry PDC → Cozumel (45 min, ~$15 USD). Ferries hourly roughly 6am–10pm.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">⚠️ Motion Sickness Note</div><div class="transport-opt-detail">The PDC–Cozumel crossing runs across the Cozumel Channel and can be rough, especially afternoon crossings. Take Dramamine or sea sickness band if susceptible. Sit outside on the upper deck in fresh air.</div></div>
+        </div>
+      </div>
+
+      <div class="transport-card">
+        <div class="transport-route">
+          <div><div class="transport-city">Cozumel</div></div>
+          <div class="transport-arrow">✈ ──</div>
+          <div style="text-align:right"><div class="transport-city">EWR</div></div>
+        </div>
+        <div class="transport-meta">Aug 18 evening or Aug 19 · 6–8 hrs with 1 stop</div>
+        <div class="transport-opts">
+          <div class="transport-opt"><div class="transport-opt-mode">⛴ Ferry → ADO → CUN Airport</div><div class="transport-opt-detail">Cozumel → PDC ferry (45 min) → ADO bus to CUN airport (~1 hr). Allow 3 full hours from Cozumel departure to check-in. Don't cut it close.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">✈ American via MIA or DFW</div><div class="transport-opt-detail">CUN → MIA/DFW → EWR. ~$280–$420. Good connection options at both hubs.</div></div>
+          <div class="transport-opt"><div class="transport-opt-mode">✈ United via IAH</div><div class="transport-opt-detail">CUN → IAH → EWR. Clean single connection. ~$280–$400. Consistent if you flew United inbound.</div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tip-box mt-24">
+      🎒 <strong>Managing dive gear across these legs:</strong> You'll be traveling with a day bag of dive gear (mask, computer, wetsuit if you buy one, GoPro). This is entirely carry-on-able. If you rent everything from operators, you're only carrying your mask, fins (optional — operators provide), and any personal electronics. The lightest approach: rent all hard gear from operators, own your mask and thin rash guard only. Most dive operators offer full rental including BCD, regulator, wetsuit, fins, tank for ~$25–35/day added to the dive price.
+    </div>
+  </div>
+</section>
+
+<!-- GEAR & COSTS -->
+<section id="gear">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What to Bring &amp; What It Costs</span>
+      <h2 class="section-title">Gear &amp; Budget</h2>
+    </div>
+
+    <div class="gear-grid" style="margin-bottom:36px;">
+      <div class="gear-card">
+        <div class="gear-title"><span class="gear-icon">🧴</span> Sunscreen — Critical Item</div>
+        <div class="gear-items">
+          <div class="gear-item must">Mineral sunscreen ONLY (zinc oxide / titanium dioxide). Brands: Sun Bum Mineral, Badger, Raw Elements, Blue Lizard. Buy at home — hard to find at Holbox or Tulum and expensive.</div>
+          <div class="gear-item warn">Chemical sunscreen (avobenzone, oxybenzone) is BANNED by Mexican law at all cenotes and in the whale shark zone. You will be turned away from tours or fined.</div>
+          <div class="gear-item">For whale shark snorkeling, a rash guard is far superior to any sunscreen — you'll be in the sun on the boat for 3+ hours.</div>
+          <div class="gear-item">SPF 30–50 mineral. Waterproof. Apply 20 min before water entry.</div>
+        </div>
+      </div>
+      <div class="gear-card">
+        <div class="gear-title"><span class="gear-icon">🤿</span> Dive Gear — Own vs. Rent</div>
+        <div class="gear-items">
+          <div class="gear-item must">Your own mask: strongly recommended. Rental masks never fit as well. Bring it from home if you have one.</div>
+          <div class="gear-item">PADI certification card (physical C-card or digital via PADI app). Essential — operators must verify cert level before diving.</div>
+          <div class="gear-item">Dive logbook (physical or PADI app). Operators log your dives; needed for AOW course.</div>
+          <div class="gear-item">3mm wetsuit: operators provide and include in rental. The cenotes are 24°C — you'll want it. Cozumel is 27–29°C — optional but recommended for long dives.</div>
+          <div class="gear-item">GoPro or underwater camera: highly recommended. The whale shark and cenote footage will be among the best you'll ever capture. Bring a wrist mount or housing.</div>
+          <div class="gear-item">Fins and BCD/regulator: rent from operators. No need to travel with these.</div>
+        </div>
+      </div>
+      <div class="gear-card">
+        <div class="gear-title"><span class="gear-icon">🦟</span> Holbox Essentials</div>
+        <div class="gear-items">
+          <div class="gear-item must">DEET insect repellent: Holbox mosquitoes in August are serious. Not a minor inconvenience — bring 30–50% DEET spray and apply at dusk. Permethrin-treated clothing is even better.</div>
+          <div class="gear-item">Long-sleeve light layer and light trousers for Holbox evenings — not for cold, for mosquitoes.</div>
+          <div class="gear-item">Cash: Withdraw 3,500–4,500 MXN at CUN airport ATM before the ferry. Holbox ATMs are unreliable. Most restaurants and your hotel accept card, but many smaller vendors and tour operations are cash only.</div>
+          <div class="gear-item">Dry bag for whale shark boat: your phone, wallet, and camera need protection on the open-water boat crossing.</div>
+        </div>
+      </div>
+      <div class="gear-card">
+        <div class="gear-title"><span class="gear-icon">📋</span> Everything Else</div>
+        <div class="gear-items">
+          <div class="gear-item">eSIM or Mexican SIM (Telcel): set up before Holbox — no reliable cell service on the island for data, but you'll need it throughout the rest of the trip for maps, Uber, and operator communication.</div>
+          <div class="gear-item">Reef-safe label for Cozumel (Marine Park regulation in addition to cenotes): same mineral sunscreen works for all.</div>
+          <div class="gear-item">Small backpack / day bag: ferry rides, cenote day trips, and island exploration all work better with a single lightweight daypack rather than a rolling suitcase.</div>
+          <div class="gear-item">Motion sickness: Dramamine or Sea-Band wristbands for the Cozumel ferry crossing if you have any tendency. The channel can be choppy.</div>
+          <div class="gear-item">Travel insurance: essential. Diving-specific coverage (DAN — Divers Alert Network — membership, $35/year) is worth having and covers hyperbaric chamber treatment in case of decompression sickness.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COSTS -->
+    <div class="section-header" style="margin-top:8px;">
+      <span class="section-label">Full Budget</span>
+      <h2 class="section-title">Cost Breakdown</h2>
+    </div>
+    <div class="costs-wrapper">
+      <table>
+        <thead><tr><th>Category</th><th>Item</th><th>Low Estimate</th><th>High Estimate</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Flights</strong></td><td>GDL → CUN (Aug 10)</td><td>$80</td><td>$150</td></tr>
+          <tr><td></td><td>CUN → EWR (Aug 18 or 19)</td><td>$280</td><td>$450</td></tr>
+          <tr><td><strong>Accommodation</strong></td><td>Holbox · 2 nights</td><td>$180</td><td>$440</td></tr>
+          <tr><td></td><td>Isla Mujeres · 1 night</td><td>$110</td><td>$260</td></tr>
+          <tr><td></td><td>Tulum/Akumal · 3 nights</td><td>$195</td><td>$480</td></tr>
+          <tr><td></td><td>Cozumel · 2–3 nights</td><td>$190</td><td>$435</td></tr>
+          <tr><td><strong>Whale Sharks</strong></td><td>Holbox tour (Aug 11)</td><td>$95</td><td>$130</td></tr>
+          <tr><td></td><td>Isla Mujeres tour (Aug 13)</td><td>$120</td><td>$145</td></tr>
+          <tr><td><strong>Cenote Diving</strong></td><td>2 days guided cavern diving (4 dives, gear rental, park fees)</td><td>$190</td><td>$280</td></tr>
+          <tr><td><strong>PADI AOW Course</strong></td><td>Optional — 5 dives split across Tulum + Cozumel</td><td>$280</td><td>$380</td></tr>
+          <tr><td><strong>Cozumel Diving</strong></td><td>2 days · 4 tank dives total (Aldora or similar)</td><td>$200</td><td>$260</td></tr>
+          <tr><td></td><td>Gear rental (if not all included)</td><td>$0</td><td>$80</td></tr>
+          <tr><td><strong>Transport</strong></td><td>All ferries, buses, colectivos, shuttles (CUN→Holbox→IM→Tulum→Cozumel)</td><td>$90</td><td>$160</td></tr>
+          <tr><td><strong>Food &amp; Drink</strong></td><td>8 days · all meals and drinks ($55–$90/day avg)</td><td>$440</td><td>$720</td></tr>
+          <tr><td><strong>Activities</strong></td><td>Bioluminescence tour, Akumal turtles, golf cart rentals, cenote entries, tips</td><td>$120</td><td>$200</td></tr>
+          <tr><td><strong>Misc</strong></td><td>Mineral sunscreen (buy at home), GoPro battery/SD, DAN insurance, incidentals</td><td>$80</td><td>$150</td></tr>
+          <tr class="cost-total"><td colspan="2"><strong>TOTAL (excluding flights)</strong></td><td><strong>$1,800</strong></td><td><strong>$3,060</strong></td></tr>
+          <tr class="cost-total"><td colspan="2"><strong>TOTAL (including flights)</strong></td><td><strong>$2,160</strong></td><td><strong>$3,660</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tip-box gold mt-16">
+      💡 <strong>Where to spend more:</strong> The whale shark operators and cenote dive guides are the places where spending toward the top of the range directly improves your experience. A $130 whale shark tour with a 10-person boat and CONANP-certified guide is meaningfully better than an $85 one with 14 people. Aldora Divers in Cozumel at $110/2-tank vs $70/2-tank at a volume operator is a night-and-day difference in the water. Accommodation on Holbox is also worth spending on — you're only there 2 nights and the island infrastructure is limited enough that the quality gap between budget and mid-range is larger than usual.
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICAL -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Yucatán-Specific</span>
+      <h2 class="section-title">Practical Info</h2>
+    </div>
+    <div class="practical-grid">
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">🌊</div><div class="pcard-title">August Conditions</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Water temperature:</strong> Sea surface ~29°C (84°F). Cenotes: ~24°C (75°F). Wear the 3mm wetsuit in cenotes even if you think you don't need it.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Air temperature:</strong> 30–35°C (86–95°F) with very high humidity. Coastal breeze helps. Inland (Tulum area) is hotter and more humid.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Rain:</strong> August is rainy season. Brief afternoon downpours common. Mornings are usually clear — hence early whale shark departures and morning dive schedules. Rain rarely lasts more than 1–2 hours.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Hurricanes:</strong> August is in hurricane season. The statistical probability of a direct hit on your specific week is low (~3–5%) but real. This is why travel insurance covering trip interruption is essential. Monitor NOAA's Atlantic hurricane center starting 2 weeks before departure.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Whale shark sea conditions:</strong> Calm mornings (4am–9am) are the norm in August. The aggregation zone is in open water — tours are cancelled if swells exceed captain safety judgment (3ft+ typically). Have a buffer day built in.</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">🤿</div><div class="pcard-title">Diving Safety</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>DAN membership:</strong> Divers Alert Network annual membership (~$35) covers emergency evacuation and hyperbaric (decompression) chamber treatment globally. The nearest recompression chambers to Cozumel are on the island itself and in Cancún. Worth having for any dive trip.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>No-fly interval:</strong> PADI recommends 18–24 hours after the last dive before flying. Plan your final Cozumel dive accordingly relative to your departure time.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Cenote rules:</strong> Touch nothing. Neutrally buoyant throughout. Stay in the light zone. Follow your guide without exception. These are not suggestions — the consequences of poor buoyancy (silt cloud, lost visibility, disoriented diver) in an enclosed space are serious.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Cozumel current:</strong> Drift diving means you move with the current, not against it. The boat follows your surface marker buoy (SMB). Listen carefully to the pre-dive briefing on SMB deployment and emergency protocols.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Hydration:</strong> Dehydration significantly increases DCS (decompression sickness) risk. Drink water before and between every dive. Avoid alcohol the evening before a heavy dive day.</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">💵</div><div class="pcard-title">Money on the Yucatán</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Holbox specifically:</strong> Withdraw all cash you'll need at CUN airport. The island ATMs are unreliable, often out of cash, and charge high fees. Budget 3,500–4,500 MXN (~$200–$265 USD) in cash for your Holbox stay.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Tulum and Cozumel:</strong> Cards accepted widely at restaurants and hotels. Cash still needed for colectivos, cenote entry fees, tips, and small stands.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Marine Park fee (Cozumel):</strong> ~$3–5 USD per day, collected by the park on the dive boat. Cash or card.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Tipping divers:</strong> Tip your dive guides $5–10 USD per person per dive if the experience is good. This is standard practice and dive guides rely on it. Cash USD is universally accepted.</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">🌐</div><div class="pcard-title">Connectivity &amp; Data</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Holbox:</strong> Limited cell service (Telcel only works in some spots). WiFi at your hotel. Don't rely on Google Maps navigation on the island.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Everywhere else:</strong> Telcel SIM or an eSIM (Airalo, Holafly) gives good 4G coverage throughout the Cancún–Playa del Carmen–Tulum corridor and Cozumel. Essential for Uber, Google Maps, operator communication, and WhatsApp.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>If you already have a Telcel SIM from the CDMX/GDL leg:</strong> It will work perfectly for this entire trip. Top up data if needed; Telcel convenience stores are everywhere.</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">🦟</div><div class="pcard-title">Health Notes</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Mosquitoes:</strong> Holbox in August has intense mosquito activity, especially at dawn, dusk, and night. Aedes aegypti mosquitoes (dengue/Zika vectors) are present. DEET 30%+ or Picaridin repellent is essential; apply before any outdoor activity and especially evenings. Long sleeves and trousers after sunset.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Dengue:</strong> Present in the Yucatán. No vaccine (a dengue vaccine exists but isn't standard for travelers). Prevention via repellent is your primary tool.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Sun:</strong> Tropical UV index is 11–12 in August (extreme). Rash guard in the water, hat and UPF shirt when not. Sunburn comes fast on the boat.</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Sargassum seaweed:</strong> Varies by year and week. Tulum and Playa del Carmen beaches can have significant sargassum accumulation in summer. Check current conditions before choosing your beach spot. Cozumel's west side and Holbox are generally less affected due to current patterns.</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <div class="pcard-header"><div class="pcard-icon">🔖</div><div class="pcard-title">Quick Reference</div></div>
+        <div class="pcard-items">
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Emergency:</strong> 911 nationwide Mexico</div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>DAN 24hr Emergency:</strong> +1-919-684-9111 (collect calls accepted)</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Cozumel Hyperbaric Chamber:</strong> Cozumel Recompression Chamber, San Miguel · +52 987 872-1430</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>Ultramar Ferry (PDC↔Cozumel):</strong> ultramarferry.com · ~$15 each way · every hour</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>ADO Bus:</strong> ado.com.mx · reliable, AC, luggage storage</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>No-fly after diving:</strong> 18 hrs minimum after single dives; 24 hrs after repetitive or deep dives</span></div>
+          <div class="pcard-item"><span class="pi">→</span><span><strong>CONANP whale shark hotline:</strong> 800 CONANP 1 (if you witness violations of the aggregation regulations)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-title">Buen Buceo, Michael 🌊</div>
+  <p class="footer-note">Yucatán Peninsula · August 10–18, 2026.<br>This leg follows directly from the Mexico City &amp; Guadalajara wedding trip. All prices are current estimates — verify with operators directly. Book whale shark tours and Holbox accommodation without delay. The sea is patient; availability is not.</p>
+  <p style="margin-top:16px;font-size:0.72rem;color:var(--muted);opacity:0.55">Travel information subject to change. Verify all operator certifications, prices, and availability independently. Diving carries inherent risk — always dive within your certification limits and with reputable operators. DAN membership recommended for all dive travel.</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 70);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.day-card').forEach(el => observer.observe(el));
+
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navLinks = document.querySelectorAll('nav a');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => { a.style.color = ''; a.style.borderBottomColor = 'transparent'; });
+        const active = document.querySelector(`nav a[href="#${entry.target.id}"]`);
+        if (active) { active.style.color = 'var(--ocean)'; active.style.borderBottomColor = 'var(--ocean)'; }
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  sections.forEach(s => io.observe(s));
+</script>
+</body>
+</html>
